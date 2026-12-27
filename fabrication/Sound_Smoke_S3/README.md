@@ -13,6 +13,11 @@
 
 **[Découvrir toutes les fonctionnalités de Sound & Smoke S3](../../documentation/Sound_Smoke_S3.md)**
 
+## Documentation et raccordement
+
+- [Sound & Smoke S3 — PCB V1.1, PDF A4 (2 pages)](../../documentation/Sound_Smoke_S3/sound_A4.pdf)
+- [Extension SX1509 — 16 sorties](../../documentation/SX1509/README.md)
+
 ## Fichiers de fabrication
 
 Ce dossier est réservé aux fichiers de fabrication des révisions matérielles de Sound & Smoke S3.

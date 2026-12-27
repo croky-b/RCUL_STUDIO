@@ -1,5 +1,11 @@
 # Light & Servo
 
+## Documentation et raccordement
+
+- [Light & Servo — PDF A4 (3 pages)](../../documentation/Light_Servo/ls_A4.pdf)
+
+## Fichiers de fabrication
+
 Ce dossier est réservé aux fichiers de fabrication des révisions matérielles de Light & Servo.
 
 **État : aucun pack de fabrication publié pour le moment.**

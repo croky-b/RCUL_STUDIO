@@ -59,6 +59,11 @@ La suite permet notamment de :
 
 Sound & Smoke S3 est développé dans le cadre de l'écosystème RCUL, avec une architecture modulaire permettant d'enrichir progressivement ses fonctionnalités. Il s'adresse aussi bien aux petites maquettes qu'aux modèles complexes, tels que les remorqueurs, les péniches, les navires de travail ou les vedettes équipées de plusieurs motorisations.
 
+## Fiche de raccordement
+
+- **[Sound & Smoke S3 — PDF A4, PCB V1.1](Sound_Smoke_S3/sound_A4.pdf)** : connecteurs, cavaliers et alimentations, sans oublier les raccordements audio et les périphériques.
+- [Extension SX1509 — 16 sorties](SX1509/README.md).
+
 ## Liens utiles
 
 - [Fichiers de fabrication de Sound & Smoke S3](../fabrication/Sound_Smoke_S3/)

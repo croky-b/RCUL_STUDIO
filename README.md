@@ -42,6 +42,7 @@ RCUL est conçu comme un ensemble de modules indépendants ou associés selon le
 | **Mini Light & Servo** | Module compact de gestion des fonctions et servomoteurs. | [Dossier](fabrication/Mini_Light_Servo/) |
 | **[Sound & Smoke S3](documentation/Sound_Smoke_S3.md)** | Simulation de moteurs, effets sonores et gestion de la fumée. | [Dossier](fabrication/Sound_Smoke_S3/) |
 | **BURC V2** | Interface de commande tactile pour le modèle radiocommandé. | [Dossier](fabrication/BURC_V2/) |
+| **[Extension SX1509](documentation/SX1509/README.md)** | Extension de 16 sorties I²C pour Mini L&S et Sound & Smoke. | [Dossier](fabrication/SX1509/) |
 
 Les fichiers de fabrication seront ajoutés progressivement, par carte et par révision matérielle. Un dossier présent ne signifie pas encore qu'une version de PCB est disponible pour fabrication.
 
@@ -57,7 +58,7 @@ Merci à RC-NAVY et aux contributeurs de l'écosystème RCUL.
 
 - [Fabrication des cartes électroniques](fabrication/README.md) : archives Gerber, perçages, nomenclatures et informations de montage lorsqu'elles sont publiées.
 - [Impression 3D](impression-3d/README.md) : pièces et accessoires mécaniques compatibles, lorsqu'ils seront disponibles.
-- [Documentation](documentation/README.md) : installation, utilisation et références.
+- [Documentation](documentation/README.md) : installation, utilisation et fiches de raccordement.
 - [Studio](studio/README.md) : installation de la suite et mises à jour.
 
 ## Installation et mises à jour
