@@ -5,7 +5,7 @@
 <h1 align="center">RCUL Studio</h1>
 <p align="center"><strong>Un écosystème de configuration et de gestion des fonctions de vos modèles réduits radiocommandés.</strong></p>
 
-> **Crédits :** le protocole RCUL (Universal RC Box System) a été créé par **[RC-NAVY](http://p.loussouarn.free.fr/)**. RCUL Studio s'inscrit dans la continuité de ce protocole et de son écosystème de modélisme radiocommandé.
+> **Crédits :** le protocole RCUL a été créé par **[RC-NAVY](http://p.loussouarn.free.fr/)**. RCUL Studio s'inscrit dans la continuité de ce protocole et de son écosystème de modélisme radiocommandé.
 
 RCUL Studio accompagne un système modulaire conçu notamment pour le modélisme naval fonctionnel : éclairage, servomoteurs, propulsion, séquences, simulation sonore, fumée et commandes à l'écran.
 
