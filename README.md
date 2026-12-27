@@ -5,6 +5,8 @@
 <h1 align="center">RCUL Studio</h1>
 <p align="center"><strong>Un écosystème de configuration et de gestion des fonctions de vos modèles réduits radiocommandés.</strong></p>
 
+<p align="center"><a href="https://github.com/croky-b/RCUL_STUDIO/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-RCUL%20Studio-1f883d?style=for-the-badge&logo=github&logoColor=white" alt="Télécharger RCUL Studio"></a></p>
+
 > **Crédits :** le protocole **RC Universal Link (RCUL)** — *Radio Controlled Universal Link* (Lien Radio Commandé Universel) — a été créé par **[Philippe Loussouarn (RC-NAVY)](http://p.loussouarn.free.fr/)**. RCUL Studio s'inscrit dans la continuité de ce protocole et de son écosystème de modélisme radiocommandé.
 
 RCUL Studio accompagne un système modulaire conçu notamment pour le modélisme naval fonctionnel : éclairage, servomoteurs, propulsion, séquences, simulation sonore, fumée et commandes à l'écran.
@@ -13,11 +15,12 @@ La suite RCUL Studio permet de configurer, programmer et entretenir les cartes c
 
 ## Télécharger et commencer
 
-- **[Versions de RCUL Studio (Releases)](https://github.com/croky-b/RCUL_STUDIO/releases)** — les archives complètes de la suite seront publiées ici.
+- **[Télécharger RCUL Studio 2.1 (ZIP, 88,2 Mo)](https://github.com/croky-b/RCUL_STUDIO/releases/download/V2.1/RCUL_Studio_Suite_2_1_distribution.zip)** — distribution complète.
+- **[Dernière version publiée](https://github.com/croky-b/RCUL_STUDIO/releases/latest)** — accès aux téléchargements de la version la plus récente.
 - **[Firmwares et procédure de première installation](https://github.com/croky-b/RCUL_STUDIO_UPDATE)** — installation initiale sur une carte ESP32 et mises à jour ultérieures.
 - **[Documentation](documentation/README.md)** — guides et liens utiles.
 
-La suite **RCUL Studio 2.1** comprend un gestionnaire de mises à jour des applications indépendant du gestionnaire de firmwares. La distribution complète 2.1 sera ajoutée aux Releases de ce dépôt.
+La suite **RCUL Studio 2.1** comprend un gestionnaire de mises à jour des applications indépendant du gestionnaire de firmwares. La distribution complète 2.1 est disponible dans les Releases de ce dépôt.
 
 ## Les applications
 
@@ -59,7 +62,7 @@ Merci à RC-NAVY et aux contributeurs de l'écosystème RCUL.
 
 ## Installation et mises à jour
 
-1. Télécharger l'archive complète de Studio depuis les [Releases](https://github.com/croky-b/RCUL_STUDIO/releases), lorsqu'une distribution est publiée.
+1. Télécharger l'archive complète de Studio depuis la [dernière Release](https://github.com/croky-b/RCUL_STUDIO/releases/latest).
 2. Extraire entièrement l'archive dans un dossier accessible en écriture.
 3. Sur Windows, lancer `Ouvrir_RCUL_Studio.cmd` avec Python 3 installé. Privilégier Chrome ou Edge pour les fonctions USB.
 4. Dans **Studio Cartes**, installer le firmware approprié pour une nouvelle carte, puis la configurer.
