@@ -1,1 +1,71 @@
-# RCUL_STUDIO
+<p align="center">
+  <img src="assets/RCUL_Original.jpg" alt="Logo RCUL" width="170">
+</p>
+
+<h1 align="center">RCUL Studio</h1>
+<p align="center"><strong>Un écosystème de configuration et de gestion des fonctions de vos modèles réduits radiocommandés.</strong></p>
+
+RCUL est un système modulaire conçu notamment pour le modélisme naval fonctionnel : éclairage, servomoteurs, propulsion, séquences, simulation sonore, fumée et commandes à l'écran.
+
+La suite RCUL Studio permet de configurer, programmer et entretenir les cartes compatibles depuis un ordinateur, sans avoir à compiler leur firmware.
+
+## Télécharger et commencer
+
+- **[Versions de RCUL Studio (Releases)](https://github.com/croky-b/RCUL_STUDIO/releases)** — les archives complètes de la suite seront publiées ici.
+- **[Firmwares et procédure de première installation](https://github.com/croky-b/RCUL_STUDIO_UPDATE)** — installation initiale sur une carte ESP32 et mises à jour ultérieures.
+- **[Documentation](documentation/README.md)** — guides et liens utiles.
+
+La suite **RCUL Studio 2.1** comprend un gestionnaire de mises à jour des applications indépendant du gestionnaire de firmwares. La distribution complète 2.1 sera ajoutée aux Releases de ce dépôt.
+
+## Les applications
+
+| Application | Fonction principale |
+| --- | --- |
+| **Cartes** | Configurer les cartes RCUL, les voies radio, les servos, les effets lumineux, les séquences et les réseaux compatibles. Installer et mettre à jour les firmwares par USB. |
+| **Audio** | Créer et préparer les sons de moteurs et les effets audio, les éditer et les exporter pour les cartes Sound & Smoke. |
+| **Écrans** | Concevoir les pages et commandes de l'interface BURC. |
+| **Console** | Communiquer avec les cartes via USB et envoyer des commandes de configuration. |
+| **Wiki** | Consulter la documentation intégrée à la suite. |
+
+## Les modules RCUL
+
+RCUL est conçu comme un ensemble de modules indépendants ou associés selon le modèle. Les rôles et les modes de liaison dépendent du matériel et de sa configuration.
+
+| Module | Fonctions | Fabrication |
+| --- | --- | --- |
+| **Light & Servo** | Éclairage, servomoteurs, fonctions auxiliaires et séquences. | [Dossier](fabrication/Light_Servo/) |
+| **Mini Light & Servo** | Module compact de gestion des fonctions et servomoteurs. | [Dossier](fabrication/Mini_Light_Servo/) |
+| **Sound & Smoke S3** | Simulation de moteurs, effets sonores et gestion de la fumée. | [Dossier](fabrication/Sound_Smoke_S3/) |
+| **BURC V2** | Interface de commande tactile pour le modèle radiocommandé. | [Dossier](fabrication/BURC_V2/) |
+
+Les fichiers de fabrication seront ajoutés progressivement, par carte et par révision matérielle. Un dossier présent ne signifie pas encore qu'une version de PCB est disponible pour fabrication.
+
+## Fichiers et documentation
+
+- [Fabrication des cartes électroniques](fabrication/README.md) : archives Gerber, perçages, nomenclatures et informations de montage lorsqu'elles sont publiées.
+- [Impression 3D](impression-3d/README.md) : pièces et accessoires mécaniques compatibles, lorsqu'ils seront disponibles.
+- [Documentation](documentation/README.md) : installation, utilisation et références.
+- [Studio](studio/README.md) : installation de la suite et mises à jour.
+
+## Installation et mises à jour
+
+1. Télécharger l'archive complète de Studio depuis les [Releases](https://github.com/croky-b/RCUL_STUDIO/releases), lorsqu'une distribution est publiée.
+2. Extraire entièrement l'archive dans un dossier accessible en écriture.
+3. Sur Windows, lancer `Ouvrir_RCUL_Studio.cmd` avec Python 3 installé. Privilégier Chrome ou Edge pour les fonctions USB.
+4. Dans **Studio Cartes**, installer le firmware approprié pour une nouvelle carte, puis la configurer.
+5. Pour les évolutions futures, utiliser **Mises à jour de Studio** dans l'accueil ou **Mises à jour** dans Cartes pour les firmwares.
+
+Les applications déjà installées restent utilisables localement. Une connexion Internet est nécessaire pour récupérer les mises à jour et les téléchargements.
+
+## À propos de la distribution
+
+Les firmwares RCUL sont distribués sous forme de packs compilés. Les sources du firmware et du décodeur ne font pas partie de cette distribution publique.
+
+Les fichiers matériels sont identifiés par référence et révision. Toujours vérifier la concordance entre le matériel, les fichiers de fabrication et le firmware avant assemblage et programmation.
+
+## Deux dépôts complémentaires
+
+| Dépôt | Rôle |
+| --- | --- |
+| **RCUL_STUDIO** (ici) | Page d'accueil publique, distributions de Studio, documentation et fichiers de fabrication. |
+| [RCUL_STUDIO_UPDATE](https://github.com/croky-b/RCUL_STUDIO_UPDATE) | Catalogue des applications et firmwares, téléchargements et mises à jour techniques. |
