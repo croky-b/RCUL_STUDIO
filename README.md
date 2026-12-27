@@ -43,6 +43,7 @@ RCUL est conçu comme un ensemble de modules indépendants ou associés selon le
 | **[Sound & Smoke S3](documentation/Sound_Smoke_S3.md)** | Simulation de moteurs, effets sonores et gestion de la fumée. | [Dossier](fabrication/Sound_Smoke_S3/) |
 | **BURC V2** | Interface de commande tactile pour le modèle radiocommandé. | [Dossier](fabrication/BURC_V2/) |
 | **[Extension SX1509](documentation/SX1509/README.md)** | Extension de 16 sorties I²C pour Mini L&S et Sound & Smoke. | [Dossier](fabrication/SX1509/) |
+| **[Waveshare Servo Driver with ESP32](documentation/Waveshare.md)** | Module de pilotage déporté de servomoteurs série, intégré à RCUL via ESP-NOW. | Matériel Waveshare |
 
 Les fichiers de fabrication seront ajoutés progressivement, par carte et par révision matérielle. Un dossier présent ne signifie pas encore qu'une version de PCB est disponible pour fabrication.
 

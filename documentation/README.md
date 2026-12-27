@@ -7,6 +7,7 @@
 ## Présentation des cartes
 
 - [Sound & Smoke S3 — fonctionnalités et présentation](Sound_Smoke_S3.md)
+- [Waveshare Servo Driver with ESP32 — intégration RCUL via ESP-NOW](Waveshare.md)
 
 ## Fiches de raccordement (PDF A4)
 
