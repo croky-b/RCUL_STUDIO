@@ -5,7 +5,9 @@
 <h1 align="center">RCUL Studio</h1>
 <p align="center"><strong>Un écosystème de configuration et de gestion des fonctions de vos modèles réduits radiocommandés.</strong></p>
 
-RCUL est un système modulaire conçu notamment pour le modélisme naval fonctionnel : éclairage, servomoteurs, propulsion, séquences, simulation sonore, fumée et commandes à l'écran.
+> **Crédits :** le protocole RCUL (Universal RC Box System) a été créé par **[RC-NAVY](http://p.loussouarn.free.fr/)**. RCUL Studio s'inscrit dans la continuité de ce protocole et de son écosystème de modélisme radiocommandé.
+
+RCUL Studio accompagne un système modulaire conçu notamment pour le modélisme naval fonctionnel : éclairage, servomoteurs, propulsion, séquences, simulation sonore, fumée et commandes à l'écran.
 
 La suite RCUL Studio permet de configurer, programmer et entretenir les cartes compatibles depuis un ordinateur, sans avoir à compiler leur firmware.
 
@@ -39,6 +41,13 @@ RCUL est conçu comme un ensemble de modules indépendants ou associés selon le
 | **BURC V2** | Interface de commande tactile pour le modèle radiocommandé. | [Dossier](fabrication/BURC_V2/) |
 
 Les fichiers de fabrication seront ajoutés progressivement, par carte et par révision matérielle. Un dossier présent ne signifie pas encore qu'une version de PCB est disponible pour fabrication.
+
+## Historique et crédits
+
+- **[RC-NAVY](http://p.loussouarn.free.fr/)** : créateur du protocole RCUL.
+- **[ESP32-BURC-Screen](https://github.com/pierrotm777/ESP32-BURC-Screen)** : dépôt historique de l'écran BURC, avec présentation du projet d'origine et de ses contributeurs.
+
+Merci à RC-NAVY et aux contributeurs de l'écosystème RCUL.
 
 ## Fichiers et documentation
 
