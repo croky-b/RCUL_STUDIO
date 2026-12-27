@@ -40,7 +40,7 @@ RCUL est conçu comme un ensemble de modules indépendants ou associés selon le
 | --- | --- | --- |
 | **Light & Servo** | Éclairage, servomoteurs, fonctions auxiliaires et séquences. | [Dossier](fabrication/Light_Servo/) |
 | **Mini Light & Servo** | Module compact de gestion des fonctions et servomoteurs. | [Dossier](fabrication/Mini_Light_Servo/) |
-| **Sound & Smoke S3** | Simulation de moteurs, effets sonores et gestion de la fumée. | [Dossier](fabrication/Sound_Smoke_S3/) |
+| **[Sound & Smoke S3](documentation/Sound_Smoke_S3.md)** | Simulation de moteurs, effets sonores et gestion de la fumée. | [Dossier](fabrication/Sound_Smoke_S3/) |
 | **BURC V2** | Interface de commande tactile pour le modèle radiocommandé. | [Dossier](fabrication/BURC_V2/) |
 
 Les fichiers de fabrication seront ajoutés progressivement, par carte et par révision matérielle. Un dossier présent ne signifie pas encore qu'une version de PCB est disponible pour fabrication.
