@@ -1,5 +1,9 @@
 # Impression 3D RCUL
 
-Ce dossier accueillera les fichiers de pièces mécaniques, boîtiers et accessoires destinés aux modules RCUL.
+Ce dossier rassemble les fichiers de pièces mécaniques, boîtiers et accessoires destinés aux modules RCUL.
 
-Aucun fichier d'impression 3D n'a encore été publié. Chaque publication devra indiquer les modules compatibles, la révision, les dimensions et les éventuelles instructions d'impression et d'assemblage.
+## Pièces disponibles
+
+- [BURC — boîtier et support pour TX16S](BURC/)
+
+Vérifier la compatibilité des pièces avec la révision du matériel avant impression et assemblage. Les paramètres d'impression et les instructions de montage seront ajoutés lorsqu'ils seront disponibles.
