@@ -8,7 +8,6 @@
 - Gestion des effets sonores, alarmes, cornes de brume et sons personnalisés.
 - Gestion du volume et de la répartition stéréo.
 - Pilotage de générateurs de fumée compatibles.
-- Fonctionnement autonome ou intégration à l'écosystème RCUL, notamment avec ESP-NOW.
 - Configuration et mise à jour par RCUL Studio.
 
 **[Découvrir toutes les fonctionnalités de Sound & Smoke S3](../../documentation/Sound_Smoke_S3.md)**
