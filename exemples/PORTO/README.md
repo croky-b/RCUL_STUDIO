@@ -32,6 +32,3 @@ Versions de référence — BURC 2.13.8, Sound & Smoke 3.4.9, Écrans 37.10 et C
 3. Sauvegardez vos réglages et vos deux cartes SD. La configuration BURC de cet exemple remplace la collection de modèles existante.
 4. Pour la carte Sound & Smoke, utilisez le [pack audio SD R2](../../audio/Sound_Smoke_S3/). Le dossier `SD_BURC` de l’exemple est réservé au BURC.
 5. Sur la radio, transmettez M1 sur CH6 (SW:8) et M2 sur CH7 (PROP + SW:4). Conservez CH3 pour les gaz.
-6. Pour l’envoi USB, suivez la procédure de la notice avec `Preparer.html` et une sauvegarde de votre propre carte. Débranchez les actionneurs avant les essais.
-
-Les projets ont été vérifiés dans Studio. La validation sur matériel reste à faire.
