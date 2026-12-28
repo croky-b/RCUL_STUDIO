@@ -1,4 +1,4 @@
-# PORTO R2 — BURC et Sound & Smoke S3
+# PORTO — BURC et Sound & Smoke S3
 
 PORTO est un exemple de remorqueur avec un écran tactile BURC et une carte Sound & Smoke S3 reliée au récepteur en SBUS. Le moteur sonore utilise la banque MultiRPM `MR_6M26`, avec sept régimes de 600 à 1 800 tr/min.
 
