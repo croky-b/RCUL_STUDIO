@@ -30,5 +30,5 @@ Versions de référence — BURC 2.13.8, Sound & Smoke 3.4.9, Écrans 37.10 et C
 1. Décompressez `PORTO_RCUL_R2.zip` et ouvrez `LIRE_MOI.txt`.
 2. Dans Écrans, ouvrez `PORTO.projet.json`. Dans Cartes, ouvrez `PORTO.cartes.json` comme projet de bateau.
 3. Sauvegardez vos réglages et vos deux cartes SD. La configuration BURC de cet exemple remplace la collection de modèles existante.
-4. Pour la carte Sound & Smoke, utilisez le [pack audio SD R2](../../audio/Sound_Smoke_S3/). Le dossier `SD_BURC` de l’exemple est réservé au BURC.
+4. Pour la carte Sound & Smoke, utilisez le [pack audio SD](../../audio/Sound_Smoke_S3/). Le dossier `SD_BURC` de l’exemple est réservé au BURC.
 5. Sur la radio, transmettez M1 sur CH6 (SW:8) et M2 sur CH7 (PROP + SW:4). Conservez CH3 pour les gaz.
