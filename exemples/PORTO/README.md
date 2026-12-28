@@ -25,9 +25,9 @@ PORTO est un exemple de remorqueur avec un écran tactile BURC et une carte Soun
 
 ## Installation
 
-Versions de référence — BURC 2.13.8, Sound & Smoke 3.4.9, Écrans 37.10 et Cartes 0.135.
+Versions de référence — BURC 2.13.8, Sound & Smoke 3.4.9, Écrans 37.10 et Cartes 0.136.
 
-1. Décompressez `PORTO_RCUL_R2.zip` et ouvrez `README.txt`.
+1. Décompressez `PORTO_RCUL_R2.zip` et ouvrez `README.md` dans le dossier `PORTO_R2`.
 2. Dans Écrans, ouvrez `PORTO.projet.json`. Dans Cartes, ouvrez `PORTO.cartes.json` comme projet de bateau.
 3. Sauvegardez vos réglages et vos deux cartes SD. La configuration BURC de cet exemple remplace la collection de modèles existante.
 4. Pour la carte Sound & Smoke, utilisez le [pack audio SD](../../audio/Sound_Smoke_S3/). Le dossier `SD_BURC` de l’exemple est réservé au BURC.
