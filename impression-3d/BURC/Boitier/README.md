@@ -22,6 +22,26 @@ Les trois pièces sont représentées dans leur ordre d'empilement.
 - Présenter les trois couches dans l'ordre indiqué par la vue éclatée et vérifier l'alignement des perçages avant fixation.
 - Le dos de la pièce 1 comporte deux points de liaison pour le support.
 
+## Option POD360 — carte de gestion des AS5600
+
+Cette pièce additionnelle permet de loger la carte d'extension de gestion des capteurs AS5600 utilisés par les POD360. Elle est **optionnelle** et vient s'intercaler entre les pièces 1 et 2 du boîtier standard.
+
+**Ordre de montage :** P1 → Option POD360 → P2 → P3.
+
+### Vue éclatée avec l'option POD360
+
+![Vue éclatée du boîtier BURC avec l'option POD360](./vue-eclatee-option-pod360.png)
+
+### Nomenclature avec l'option POD360
+
+![Nomenclature du boîtier BURC avec l'option POD360](./nomenclature-option-pod360.png)
+
+| Pièce supplémentaire | Fichier STL | Encombrement X × Y × Z (mm) |
+| --- | --- | --- |
+| Option POD360 | [Option Pod 360 (STL)](Option%20Pod%20360.stl) | 8,3 × 131,7 × 85,3 |
+
+Les trois pièces du boîtier standard sont conservées. La carte électronique et la visserie ne sont pas représentées.
+
 ## Composants et visserie
 
 
