@@ -8,7 +8,7 @@ Le montage a été conçu pour réutiliser les trous existants de la radio : auc
 
 ![Vue éclatée de l'extension POD360 TX16S](./vue-eclatee.png)
 
-Les positions relatives du boîtier et du fond reprennent leur repère STL commun. La liaison avec la glissière est représentée d'après les profils géométriques, et l'adaptateur interne est aligné avec ses perçages de fixation. Les écarts servent à rendre les liaisons visibles : le retrait du boîtier se fait en coulissant le long de la glissière.
+le retrait du boîtier se fait en coulissant le long de la glissière.
 
 ## Nomenclature des pièces imprimées
 
@@ -30,13 +30,12 @@ Les positions relatives du boîtier et du fond reprennent leur repère STL commu
 4. Assembler le boîtier de l'extension et son fond, puis engager le boîtier dans la glissière.
 5. Pour retirer l'extension, faire coulisser le boîtier sans dévisser la glissière.
 
-Le support connecteur est présenté séparément sur la vue éclatée ; sa position précise et le raccordement électrique seront documentés après confirmation.
 
 ## Composants et visserie
 
 | Composant | Description |
 | --- | --- |
-| Inserts filetés M3 | Renfort des pas de vis dans les pièces imprimées. |
-| Vis M3 | Visserie compatible avec les inserts ; longueurs et quantités à préciser. |
+| Inserts filetés M3 |
+| Vis M3 | 
 
 La radio, les composants électroniques et la visserie ne sont pas représentés dans les illustrations 3D.
