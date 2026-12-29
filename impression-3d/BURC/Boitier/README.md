@@ -40,7 +40,15 @@ Cette pièce additionnelle permet de loger la carte d'extension de gestion des c
 | --- | --- | --- |
 | Option POD360 | [Option Pod 360 (STL)](Option%20Pod%20360.stl) | 8,3 × 131,7 × 85,3 |
 
-Les trois pièces du boîtier standard sont conservées. La carte électronique et la visserie ne sont pas représentées.
+Les trois pièces du boîtier standard sont conservées. La carte électronique et la visserie ne sont pas représentées dans les vues mécaniques ci-dessus.
+
+### Montage de la carte de gestion des AS5600
+
+![Montage de la carte BURC POD360 et raccordement à l'écran BURC](./montage-carte-option-pod360.png)
+
+La carte se fixe sur les quatre plots intérieurs du module. Les deux connecteurs POD s'encastrent dans les encoches latérales du boîtier.
+
+Le connecteur de droite est raccordé à l'écran BURC : **SDA → GPIO 19** et **SCL → GPIO 20**.
 
 ## Composants et visserie
 
