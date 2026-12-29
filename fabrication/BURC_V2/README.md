@@ -1,10 +1,5 @@
 # BURC V2
 
-Ce dossier rassemble la documentation de fabrication des révisions matérielles de BURC V2.
-
-**État : aucun pack de fabrication PCB complet publié pour le moment.**
-
-Les prochaines publications préciseront la révision du PCB, les fichiers nécessaires et la compatibilité du firmware. Pour la programmation, consulter la [procédure d'installation RCUL](https://github.com/croky-b/RCUL_STUDIO_UPDATE).
 
 ## Écran tactile utilisé
 
