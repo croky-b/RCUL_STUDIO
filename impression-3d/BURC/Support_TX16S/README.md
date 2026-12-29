@@ -4,7 +4,7 @@
 
 ![Vue éclatée du support TX16S](./vue-eclatee.png)
 
-Les orientations des deux pièces sont reprises des fichiers STL. Le bras est écarté suivant l'axe Z pour rendre la zone de liaison visible. La visserie n'est pas représentée.
+
 
 ## Nomenclature des pièces imprimées
 
@@ -23,6 +23,4 @@ Les orientations des deux pièces sont reprises des fichiers STL. Le bras est é
 
 ## Composants et visserie
 
-Les références, les dimensions et les quantités de visserie d'articulation et de fixation restent à confirmer.
 
-Les paramètres d'impression et les instructions détaillées d'assemblage seront précisés ultérieurement.
