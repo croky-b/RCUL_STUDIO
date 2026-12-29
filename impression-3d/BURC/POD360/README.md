@@ -18,8 +18,8 @@ Quantités pour la réalisation d'une commande POD.
 |---:|---|---|---|
 | 1 | Collecteur tournant à passage central | Alésage Ø 10 mm, 6 voies, 2 A annoncés par le vendeur | [AliExpress](https://fr.aliexpress.com/item/1005010776020042.html) |
 | 1 | Potentiomètre ajustable vertical | RM063 (RM-063), **10 kΩ**, 3 broches — sélectionner la variante **10K** | [AliExpress (lot de 10)](https://fr.aliexpress.com/item/1005011823051702.html) |
-| 1 | Capteur d'angle magnétique | Module AS5600, interface I²C, carte compatible avec SUP AS5600 (environ 23 × 23 mm dans la CAO) | Référence du module à confirmer |
-| 1 | Aimant diamétralement aimanté | Ø 4 × 2 mm environ dans le modèle CAO ; confirmer les dimensions de l'aimant réel | À confirmer |
+| 1 | Capteur d'angle magnétique | Module AS5600, interface I²C,
+| 1 | Aimant diamétralement aimanté | Ø 4 × 2 mm ;
 | — | Visserie d'assemblage | Dimensions et quantités à préciser après validation du montage | — |
 | — | Fils souples | Pour le raccordement du potentiomètre, du collecteur tournant et de l'AS5600 | — |
 
