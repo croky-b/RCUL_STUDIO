@@ -23,4 +23,4 @@ Quantités pour la réalisation d'une commande POD.
 | — | Visserie d'assemblage | Dimensions et quantités à préciser après validation du montage | — |
 | — | Fils souples | Pour le raccordement du potentiomètre, du collecteur tournant et de l'AS5600 | — |
 
-Vérifier l'encombrement et la variante des composants avant commande. Les liens sont des références d'achat ; les tarifs et la disponibilité peuvent évoluer.
+
