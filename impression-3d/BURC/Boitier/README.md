@@ -4,7 +4,7 @@
 
 ![Vue éclatée du boîtier BURC](./vue-eclatee.png)
 
-Les trois pièces sont représentées dans leur ordre d'empilement, d'après le repère commun des fichiers STL. Un espacement a été ajouté uniquement pour rendre les pièces visibles.
+Les trois pièces sont représentées dans leur ordre d'empilement.
 
 ## Nomenclature des pièces imprimées
 
@@ -24,6 +24,4 @@ Les trois pièces sont représentées dans leur ordre d'empilement, d'après le 
 
 ## Composants et visserie
 
-Les références des composants non imprimés, de la visserie et leurs quantités restent à confirmer. Les illustrations ne représentent que les pièces STL.
 
-Les paramètres d'impression et les instructions détaillées d'assemblage seront précisés ultérieurement.
