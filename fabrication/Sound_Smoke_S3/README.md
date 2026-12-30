@@ -2,9 +2,15 @@
 
 **Carte de simulation sonore et de gestion de fumée pour le modélisme radiocommandé, basée sur un ESP32-S3.**
 
-![Vue d'ensemble du PCB Sound & Smoke S3](Sound_Smoke_S3_PCB.png)
+## Vues du PCB assemblé
 
-*Illustration du PCB assemblé.*
+**Vue avant**
+
+![Vue avant du PCB Sound & Smoke S3](Sound_Smoke_S3_PCB.png)
+
+**Vue arrière — module Mini560**
+
+![Vue arrière du PCB Sound & Smoke S3 avec le Mini560](Sound_Smoke_S3_PCB_arriere.png)
 
 ## Fonctionnalités principales
 
@@ -18,6 +24,7 @@
 
 ## Documentation et raccordement
 
+- [Schéma électrique — PCB V1.1 (PDF)](sound_v1.1.pdf)
 - [Sound & Smoke S3 — PCB V1.1, PDF A4 (2 pages)](../../documentation/Sound_Smoke_S3/sound_A4.pdf)
 - [Extension SX1509 — 16 sorties](../../documentation/SX1509/README.md)
 
