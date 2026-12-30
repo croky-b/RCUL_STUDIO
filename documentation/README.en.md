@@ -2,7 +2,7 @@
 
 [Français](README.md) · **English**
 
-- [First-time firmware installation and update procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE)
+- [First-time firmware installation and update procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md)
 - [Installing RCUL Studio](../studio/README.en.md)
 - [Manufacturing files](../fabrication/README.en.md)
 

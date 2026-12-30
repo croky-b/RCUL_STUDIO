@@ -28,4 +28,4 @@
 
 This folder contains manufacturing files for the hardware revisions of Light & Servo.
 
-For programming, see the [RCUL installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE).
+For programming, see the [RCUL installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md).

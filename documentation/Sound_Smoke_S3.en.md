@@ -70,7 +70,7 @@ Sound & Smoke S3 is developed as part of the RCUL ecosystem, with a modular arch
 
 - [Sound & Smoke S3 manufacturing files](../fabrication/Sound_Smoke_S3/README.en.md)
 - [Download RCUL Studio](https://github.com/croky-b/RCUL_STUDIO/releases/latest)
-- [First-time firmware installation and updates](https://github.com/croky-b/RCUL_STUDIO_UPDATE)
+- [First-time firmware installation and updates](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md)
 - [RCUL documentation](README.en.md)
 
 The **RC Universal Link (RCUL)** protocol — *Radio Controlled Universal Link* — was created by [Philippe Loussouarn (RC-NAVY)](http://p.loussouarn.free.fr/). See the [introduction to the BURC/RCUL system on Modelisme.com](https://www.modelisme.com/forum/threads/boitier-universel-rc.214196/).

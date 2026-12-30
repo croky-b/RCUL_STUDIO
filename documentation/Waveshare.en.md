@@ -27,7 +27,7 @@ Consult the [official Waveshare documentation](https://docs.waveshare.com/Servo_
 
 The [RCUL firmware catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/catalogue.rcul.json) lists the target `WAVESHARE_SERVO` (variant `WAVESHARE_SERVO_ESP32`), version **0.5.4**, in the **test channel**.
 
-- [RCUL firmware and procedures](https://github.com/croky-b/RCUL_STUDIO_UPDATE)
+- [RCUL firmware and procedures](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md)
 - [Download RCUL Studio](https://github.com/croky-b/RCUL_STUDIO/releases/latest)
 
 RCUL firmware is separate from the original Waveshare firmware. Hardware compatibility and the first-time installation procedure must be verified before programming.

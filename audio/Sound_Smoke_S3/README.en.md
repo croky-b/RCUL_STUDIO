@@ -11,4 +11,4 @@ This folder contains ZIP archives of engine sounds and sound effects for Sound &
 3. Copy the extracted folders directly to the root of the SD card. Check that the folders `ENGINES`, `FIXEDSOUND` and `USERSOUND` are visible immediately when you open the card.
 4. With the module powered off, insert the SD card, then turn the module on.
 
-To install the firmware, see [RCUL Studio — Firmware and updates](https://github.com/croky-b/RCUL_STUDIO_UPDATE).
+To install the firmware, see [RCUL Studio — Firmware and updates](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md).

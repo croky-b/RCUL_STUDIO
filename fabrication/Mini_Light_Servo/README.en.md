@@ -41,4 +41,4 @@ Observe the order of the three pins: **signal / positive / GND**.
 
 This folder contains manufacturing files for the hardware revisions of Mini Light & Servo.
 
-For programming, see the [RCUL installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE).
+For programming, see the [RCUL installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md).

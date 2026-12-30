@@ -20,7 +20,7 @@ The RCUL Studio suite allows you to configure, program and maintain compatible b
 
 - **[Download RCUL Studio 2.1 (ZIP, 88.2 MB)](https://github.com/croky-b/RCUL_STUDIO/releases/download/V2.1/RCUL_Studio_Suite_2_1_distribution.zip)** — complete distribution.
 - **[Latest release](https://github.com/croky-b/RCUL_STUDIO/releases/latest)** — access the latest downloads.
-- **[Firmware and first-time installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE)** — initial installation on an ESP32 board and subsequent updates.
+- **[Firmware and first-time installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md)** — initial installation on an ESP32 board and subsequent updates.
 - **[Documentation](documentation/README.en.md)** — guides and useful links.
 
 The **RCUL Studio 2.1** suite includes an application update manager independent of the firmware update manager. The complete 2.1 distribution is available in this repository's Releases.
@@ -89,6 +89,6 @@ Hardware files are identified by reference and revision. Always check that the h
 | Repository | Role |
 | --- | --- |
 | **RCUL_STUDIO** (here) | Public home page, Studio distributions, documentation and manufacturing files. |
-| [RCUL_STUDIO_UPDATE](https://github.com/croky-b/RCUL_STUDIO_UPDATE) | Application and firmware catalogue, downloads and technical updates. |
+| [RCUL_STUDIO_UPDATE](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md) | Application and firmware catalogue, downloads and technical updates. |
 
 > English Markdown documentation is available alongside the French originals. Existing PDF wiring sheets, some illustrations and software interface labels remain in French; hardware files and downloads are shared between both languages.

@@ -202,7 +202,7 @@ The two SD cards serve different roles: the BURC SD card contains its screen con
 1. Back up current configurations and SD cards. Disconnect ESCs, motors and actuators before installation.
 2. In Écrans, **Sauvegarder le projet** (Save project) keeps an editable file (`PORTO.projet.json` in the pack). **Exporter la configuration** (Export configuration) produces the configuration to copy into `CONFIG/burc_config.json` on the BURC SD card. Warning: it replaces the existing model collection.
 3. In Cartes, save the boat project (`PORTO.cartes.json` in the pack).
-4. If the boards do not yet have RCUL firmware, follow the [first-time installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE). Use the complete package corresponding exactly to the board.
+4. If the boards do not yet have RCUL firmware, follow the [first-time installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md). Use the complete package corresponding exactly to the board.
 5. Connect Sound via USB, open the PORTO project and click **Envoyer à la carte** (Send to board). Cartes 0.136 automatically reads the board's native configuration, checks the hardware identity and applies the project settings.
 6. Wait for confirmation of success, disconnect and reconnect the board.
 7. With power off, insert the SD cards and start the modules. On BURC, select PORTO, then START.
