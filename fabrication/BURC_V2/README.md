@@ -66,8 +66,6 @@ Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S. Il
 | Répétitions supplémentaires | REP 2 — 3 trames par symbole |
 | Debug série radio | Non |
 
-> [!IMPORTANT]
-> **Réglage radio validé sur une TX16S par un essai réel : sélectionner SBUS OUT Futaba — TX non inversé.** Ne pas sélectionner la variante TX inversée pour ce montage.
 
 Configurer les voies d'écolage dans les mixages du modèle EdgeTX pour reprendre uniquement les voies de commandes BURC nécessaires, et vérifier leur fonctionnement dans le moniteur de voies.
 
