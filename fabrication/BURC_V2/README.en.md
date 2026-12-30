@@ -89,6 +89,49 @@ With the three-connection arrangement, leave GPIO18 disconnected, disable the ra
 > [!NOTE]
 > **Validation status:** the radio settings above have been tested on a TX16S. Trainer mode compatibility and power switching have been verified in EdgeTX source code. The complete three-wire arrangement and MP1584 power supply still need to be verified on both TX16S MK1 and MK2. Perform initial tests with propulsion and actuators disconnected.
 
+## microSD card — configuration and images
+
+**[Download the BURC example SD card archive (ZIP)](BURC_SD_exemple.zip?raw=1)**
+
+The archive provides the folder structure and the previously published [PORTO](../../exemples/PORTO/README.en.md) example configuration. PORTO retains its original settings and uses built-in icons, so no external image file is required for the example. No firmware is included.
+
+### Prepare the card
+
+1. Back up the existing SD card. For a new card, **FAT32** is recommended.
+2. Extract the archive directly to the root of the SD card, without an extra enclosing folder.
+3. To use your own models, replace only `CONFIG/burc_config.json` with the file exported from RCUL Studio Screens (Écrans). Do not accidentally overwrite an existing custom configuration.
+4. Restart BURC. Check the transmission settings and commands before connecting propulsion and actuators.
+
+```text
+SD/
+├── CONFIG/
+│   ├── burc_config.json
+│   └── podjoy.json       (optional, not included)
+├── IMAGES/              (photos and boat views)
+├── ICONS/               (custom icons)
+└── UPDATE/              (firmware update option)
+```
+
+- **`/CONFIG/burc_config.json`**: models, pages, commands and radio settings; 1 to 10 models, 512 KiB maximum.
+- `/CONFIG/podjoy.json`: optional POD joystick settings; defaults are used if absent.
+- `/UPDATE/fw.bin`: reserved for the application firmware binary when an SD update is intended. Do not copy a ZIP archive or full flash image here. The firmware removes the file following a successful installation.
+
+### Image formats
+
+| Resource | Format | Dimensions and location |
+| --- | --- | --- |
+| Home-screen model photo | PNG recommended, JPEG possible | Maximum 2048 × 2048 px; displayed within 100 × 90 px. Example: `/IMAGES/porto.png` |
+| Interactive boat view | PNG | **Exactly 800 × 480 px**, under `/IMAGES/` |
+| Large custom icon | PNG, transparent background recommended | **56 × 56 px**, example `/ICONS/burc_001_56.png` |
+| Small custom icon | PNG, transparent background recommended | **32 × 32 px**, example `/ICONS/burc_001_32.png` |
+
+Specify the photo path explicitly in the Screens model (`model.image`, e.g. `/IMAGES/porto.png`). The JSON stores the path, not the image itself. This also avoids the legacy naming difference between `modèle1.png` and `modele1.png`.
+
+Screens automatically generates the 800 × 480 PNG boat-view background and both custom-icon sizes in its SD export ZIP. The JSON refers to the `_56.png` file, and BURC selects the `_32.png` version for small buttons. Home-screen photos currently need to be copied separately.
+
+> [!NOTE]
+> The actual configuration path is `/CONFIG/burc_config.json`. Some older on-screen help text incorrectly refers to `/burc_config.json` at the root. The legacy `/sextet/modele.json` path is only relevant for older configurations.
+
 ## POD360 option — AS5600 management board
 
 ![POD360 expansion board assembly and wiring](../../impression-3d/BURC/Boitier/montage-carte-option-pod360.png)
