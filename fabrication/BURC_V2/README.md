@@ -60,8 +60,7 @@ Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S. Il
 | Module RF interne TX16S | Selon le récepteur utilisé |
 | Module RF externe TX16S | OFF |
 | Mode d'écolage EdgeTX | Master / SBUS Module |
-| Entrée radio BURC | Aucune (`radio.input = none`) |
-| Sortie radio BURC | SBUS inversé |
+
 
 Configurer les voies d'écolage dans les mixages du modèle EdgeTX pour reprendre uniquement les voies de commandes BURC nécessaires, et vérifier leur fonctionnement dans le moniteur de voies.
 
