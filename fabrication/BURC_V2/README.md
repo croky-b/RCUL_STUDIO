@@ -70,8 +70,6 @@ L'entrée GPIO18 (TX16S vers BURC) n'est pas nécessaire pour les boutons, curse
 
 Avec le montage à trois connexions, laisser GPIO18 non connecté, désactiver l'entrée radio et **ne pas utiliser les modes POD dépendant des voies radio entrantes**.
 
-> [!NOTE]
-> **État de validation :** compatibilité du mode d'écolage et activation de l'alimentation vérifiées dans le code EdgeTX. Le montage complet reste à tester sur TX16S MK1 et MK2 avec le BURC alimenté par le MP1584. Effectuer les premiers essais sans propulsion ni actionneurs connectés.
 
 ## Option POD360 — carte de gestion des AS5600
 
