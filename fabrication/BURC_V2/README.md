@@ -50,6 +50,8 @@ L'extension optionnelle permet de gérer les deux POD360. Elle utilise un multip
 
 Les deux connecteurs POD possèdent chacun les cinq signaux dans l'ordre **VCC, GND, SDA, SCL, ANA**, de haut en bas sur le schéma.
 
+Voir aussi la [page de fabrication BURC POD](../BURC_POD/).
+
 Voir le [montage mécanique de l'option POD360](../../impression-3d/BURC/Boitier/#option-pod360--carte-de-gestion-des-as5600).
 
 ## Impression 3D
