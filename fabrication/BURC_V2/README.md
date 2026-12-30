@@ -60,7 +60,14 @@ Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S. Il
 | Module RF interne TX16S | Selon le récepteur utilisé |
 | Module RF externe TX16S | OFF |
 | Mode d'écolage EdgeTX | Master / SBUS Module |
+| Sortie radio BURC (GPIO17) | **SBUS OUT Futaba — TX non inversé** |
+| Entrée radio BURC (GPIO18) | Entrée désactivée |
+| Vitesse SBUS | NORMAL — 14 ms |
+| Répétitions supplémentaires | REP 2 — 3 trames par symbole |
+| Debug série radio | Non |
 
+> [!IMPORTANT]
+> **Réglage radio validé sur une TX16S par un essai réel : sélectionner SBUS OUT Futaba — TX non inversé.** Ne pas sélectionner la variante TX inversée pour ce montage.
 
 Configurer les voies d'écolage dans les mixages du modèle EdgeTX pour reprendre uniquement les voies de commandes BURC nécessaires, et vérifier leur fonctionnement dans le moniteur de voies.
 
@@ -69,6 +76,9 @@ Configurer les voies d'écolage dans les mixages du modèle EdgeTX pour reprendr
 L'entrée GPIO18 (TX16S vers BURC) n'est pas nécessaire pour les boutons, curseurs, commandes Xany/Sextet, POD360 tactiles ou POD360 physiques en mode manuel avec AS5600 et ADS1115. Elle est nécessaire si le BURC doit récupérer les axes du joystick de la radio ou une voie radio utilisée comme source de puissance des POD.
 
 Avec le montage à trois connexions, laisser GPIO18 non connecté, désactiver l'entrée radio et **ne pas utiliser les modes POD dépendant des voies radio entrantes**.
+
+> [!NOTE]
+> Le réglage radio ci-dessus a été validé sur une TX16S. Le montage complet à trois fils et l'alimentation par MP1584 restent à vérifier sur les deux générations TX16S MK1 et MK2. Effectuer les premiers essais avec la propulsion et les actionneurs déconnectés.
 
 
 ## Option POD360 — carte de gestion des AS5600

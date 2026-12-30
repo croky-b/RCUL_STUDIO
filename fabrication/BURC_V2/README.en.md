@@ -59,8 +59,14 @@ This proposed arrangement allows BURC to plug into the TX16S JR bay without an A
 | TX16S internal RF module | According to the receiver used |
 | TX16S external RF module | OFF |
 | EdgeTX trainer mode | Master / SBUS Module |
-| BURC radio input | None (`radio.input = none`) |
-| BURC radio output | Inverted SBUS — idle-low SBUS signal, to be verified with an oscilloscope |
+| BURC radio output (GPIO17) | **SBUS OUT Futaba — non-inverted TX** |
+| BURC radio input (GPIO18) | Disabled (`radio.input = none`) |
+| SBUS speed | NORMAL — 14 ms |
+| Additional repetitions | REP 2 — 3 frames per symbol |
+| Radio serial debug | No |
+
+> [!IMPORTANT]
+> **Radio settings successfully tested on a TX16S: select SBUS OUT Futaba — non-inverted TX.** Do not select the inverted TX variant for this setup.
 
 In this mode, EdgeTX powers the bay when the trainer interface is initialised, even though the external RF module is disabled. This behaviour is present in the source code of [EdgeTX 2.10.0](https://github.com/EdgeTX/edgetx/blob/v2.10.0/radio/src/trainer.cpp#L179-L205) and [EdgeTX 2.11.4](https://github.com/EdgeTX/edgetx/blob/v2.11.4/radio/src/trainer.cpp#L176-L209). See also the [EdgeTX Trainer manual](https://manual.edgetx.org/color-radios/model-settings/model-setup/trainer).
 
@@ -73,7 +79,7 @@ GPIO18 input (TX16S to BURC) is not required for buttons, sliders, Xany/Sextet c
 With the three-connection arrangement, leave GPIO18 disconnected, disable the radio input and **do not use POD modes that depend on incoming radio channels**.
 
 > [!NOTE]
-> **Validation status:** trainer mode compatibility and power switching have been verified in EdgeTX source code. The complete wiring still needs to be tested on TX16S MK1 and MK2 with BURC powered by the MP1584. Perform initial tests with propulsion and actuators disconnected.
+> **Validation status:** the radio settings above have been tested on a TX16S. Trainer mode compatibility and power switching have been verified in EdgeTX source code. The complete three-wire arrangement and MP1584 power supply still need to be verified on both TX16S MK1 and MK2. Perform initial tests with propulsion and actuators disconnected.
 
 ## POD360 option — AS5600 management board
 
