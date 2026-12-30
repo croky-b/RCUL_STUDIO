@@ -1,5 +1,7 @@
 # RCUL Sound & Smoke S3
 
+**Français** · [English](Sound_Smoke_S3.en.md)
+
 **Module de simulation sonore et de gestion de fumée pour le modélisme radiocommandé.**
 
 Sound & Smoke S3 est une carte électronique basée sur un ESP32-S3, développée principalement pour le modélisme naval fonctionnel. Son objectif est de reproduire l'environnement sonore d'un modèle réel en synchronisant les sons et les effets visuels avec les commandes du modéliste.

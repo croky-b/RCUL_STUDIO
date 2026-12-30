@@ -1,5 +1,7 @@
 # Sound & Smoke S3 — Carte SD audio
 
+**Français** · [English](README.en.md)
+
 Ce dossier est destiné aux archives ZIP des sons moteur et des bruitages pour Sound & Smoke S3.
 
 ## Préparer la carte SD

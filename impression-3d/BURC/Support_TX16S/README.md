@@ -1,5 +1,7 @@
 # Support TX16S — BURC
 
+**Français** · [English](README.en.md)
+
 ## Vue éclatée
 
 ![Vue éclatée du support TX16S](./vue-eclatee.png)

@@ -1,5 +1,7 @@
 # Waveshare Servo Driver with ESP32 — intégration RCUL
 
+**Français** · [English](Waveshare.en.md)
+
 La carte **Waveshare Servo Driver with ESP32** (référence fabricant 21593) est un contrôleur de servomoteurs à bus série basé sur un ESP32. Il s’agit d'une carte du commerce fabriquée par Waveshare, intégrée à l’écosystème RCUL grâce à un firmware dédié et à la communication **ESP-NOW**.
 
 ## Fonctionnement dans RCUL

@@ -1,5 +1,7 @@
 # Boîtier BURC
 
+**Français** · [English](README.en.md)
+
 ## Vue éclatée
 
 ![Vue éclatée du boîtier BURC](./vue-eclatee.png)

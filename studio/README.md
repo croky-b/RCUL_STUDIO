@@ -1,5 +1,7 @@
 # RCUL Studio — installation
 
+**Français** · [English](README.en.md)
+
 La distribution complète de Studio est destinée aux [Releases GitHub](https://github.com/croky-b/RCUL_STUDIO/releases). La première archive de la suite 2.1 est disponible : **[Télécharger RCUL Studio 2.1 (ZIP, 88,2 Mo)](https://github.com/croky-b/RCUL_STUDIO/releases/download/V2.1/RCUL_Studio_Suite_2_1_distribution.zip)**. Pour les versions ultérieures, consulter la [dernière Release](https://github.com/croky-b/RCUL_STUDIO/releases/latest).
 
 RCUL Studio 2.1 inclut :

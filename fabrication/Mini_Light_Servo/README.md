@@ -1,5 +1,7 @@
 # Mini Light & Servo
 
+**Français** · [English](README.en.md)
+
 ## Vue du PCB assemblé
 
 ![Mini Light & Servo équipé de l'ESP32-S3 Super Mini](Mini_Light_Servo_ESP32S3_face.png)

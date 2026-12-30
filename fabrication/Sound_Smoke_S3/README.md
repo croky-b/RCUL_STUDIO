@@ -1,5 +1,7 @@
 # Sound & Smoke S3
 
+**Français** · [English](README.en.md)
+
 **Carte de simulation sonore et de gestion de fumée pour le modélisme radiocommandé, basée sur un ESP32-S3.**
 
 ## Vues du PCB assemblé

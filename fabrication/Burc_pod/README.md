@@ -1,5 +1,7 @@
 # BURC POD — carte d'extension POD360
 
+**Français** · [English](README.en.md)
+
 **Révision du PCB : v1.0**
 
 Cette carte optionnelle permet au BURC V2 de gérer jusqu'à deux commandes POD360, chacune équipée d'un capteur d'angle magnétique AS5600 et d'un potentiomètre de gaz.

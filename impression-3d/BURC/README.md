@@ -1,5 +1,7 @@
 # BURC — impression 3D
 
+**Français** · [English](README.en.md)
+
 Fichiers STL des pièces mécaniques du BURC et de ses accessoires.
 
 | Ensemble | Contenu |

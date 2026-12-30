@@ -1,5 +1,7 @@
 # Extension SX1509
 
+**Français** · [English](README.en.md)
+
 Module d'extension de **16 sorties** via le bus I²C, destiné aux cartes Mini Light & Servo et Sound & Smoke compatibles.
 
 ## Fiche de raccordement

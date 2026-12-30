@@ -1,5 +1,7 @@
 # Commande POD 360° — AS5600 V3
 
+**Français** · [English](README.en.md)
+
 Commande de propulsion azimutale pour le pupitre BURC : orientation sur 360° par capteur magnétique AS5600 et réglage des gaz par potentiomètre. Le collecteur tournant assure la continuité électrique des fils pendant la rotation.
 
 ## Vue éclatée

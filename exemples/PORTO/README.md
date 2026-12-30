@@ -1,5 +1,7 @@
 # PORTO — BURC et Sound & Smoke S3
 
+**Français** · [English](README.en.md)
+
 PORTO est un exemple de remorqueur avec un écran tactile BURC et une carte Sound & Smoke S3 reliée au récepteur en SBUS. Le moteur sonore utilise la banque MultiRPM `MR_6M26`, avec sept régimes de 600 à 1 800 tr/min.
 
 ## Fichiers de l’exemple
@@ -32,3 +34,5 @@ Versions de référence — BURC 2.13.8, Sound & Smoke 3.4.9, Écrans 37.10 et C
 3. Sauvegardez vos réglages et vos deux cartes SD. La configuration BURC de cet exemple remplace la collection de modèles existante.
 4. Pour la carte Sound & Smoke, utilisez le [pack audio SD](../../audio/Sound_Smoke_S3/). Le dossier `SD_BURC` de l’exemple est réservé au BURC.
 5. Sur la radio, transmettez M1 sur CH6 (SW:8) et M2 sur CH7 (PROP + SW:4). Conservez CH3 pour les gaz.
+
+Pour une explication pas à pas, voir le [tutoriel PORTO](../README.md).

@@ -1,5 +1,7 @@
 # BURC V2
 
+**Français** · [English](README.en.md)
+
 
 ## Écran tactile utilisé
 

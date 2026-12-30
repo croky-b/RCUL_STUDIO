@@ -1,5 +1,7 @@
 # Fabrication des cartes RCUL
 
+**Français** · [English](README.en.md)
+
 > **Crédits matériels :** une grande partie de la conception des PCB de l'écosystème RCUL a été réalisée par **[pierrotm777](https://github.com/pierrotm777)**. Un grand merci pour sa contribution majeure au développement matériel du projet.
 
  Chaque carte conserve ses propres révisions matérielles.

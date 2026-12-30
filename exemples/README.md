@@ -1,5 +1,6 @@
-
 # PORTO — Créer son premier modèle BURC + Sound & Smoke S3
+
+**Français** · [English](README.en.md)
 
 Tutoriel basé sur le projet **PORTO** : Écrans 37.10, Cartes 0.136, BURC 2.13.8 et Sound & Smoke S3 3.4.9.
 
@@ -232,3 +233,4 @@ Cette méthode s'applique aux autres modèles : définir les fonctions, créer l
 
 ---
 
+[Fichiers de l'exemple PORTO](PORTO/)

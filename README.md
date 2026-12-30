@@ -3,6 +3,9 @@
 </p>
 
 <h1 align="center">RCUL Studio</h1>
+
+<p align="center"><strong>Français</strong> · <a href="README.en.md">English</a></p>
+
 <p align="center"><strong>Un écosystème de configuration et de gestion des fonctions de vos modèles réduits radiocommandés.</strong></p>
 
 <p align="center"><a href="https://github.com/croky-b/RCUL_STUDIO/releases/latest"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-RCUL%20Studio-1f883d?style=for-the-badge&logo=github&logoColor=white" alt="Télécharger RCUL Studio"></a></p>
@@ -62,6 +65,8 @@ Merci à RC-NAVY et aux contributeurs de l'écosystème RCUL.
 - [Impression 3D](impression-3d/README.md) : pièces et accessoires mécaniques compatibles, lorsqu'ils seront disponibles.
 - [Documentation](documentation/README.md) : installation, utilisation et fiches de raccordement.
 - [Studio](studio/README.md) : installation de la suite et mises à jour.
+- [Exemples](exemples/README.md) : tutoriel PORTO pas à pas.
+- [Audio Sound & Smoke](audio/Sound_Smoke_S3/) : packs audio et préparation de la carte SD.
 
 ## Installation et mises à jour
 

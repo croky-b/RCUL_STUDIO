@@ -1,5 +1,7 @@
 # Documentation RCUL
 
+**Français** · [English](README.en.md)
+
 - [Procédure d'installation initiale et de mise à jour des firmwares](https://github.com/croky-b/RCUL_STUDIO_UPDATE)
 - [Installation de RCUL Studio](../studio/)
 - [Fichiers de fabrication](../fabrication/)

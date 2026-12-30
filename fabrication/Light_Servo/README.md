@@ -1,5 +1,7 @@
 # Light & Servo
 
+**Français** · [English](README.en.md)
+
 ## Vue du PCB assemblé
 
 ![Illustration du PCB Light & Servo avec les modules ESP32 D1 MINI et SX1509](Light_Servo_PCB.png)

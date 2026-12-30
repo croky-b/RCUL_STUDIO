@@ -1,5 +1,7 @@
 # Extension SX1509
 
+**Français** · [English](README.en.md)
+
 Extension de 16 sorties I²C pour Mini Light & Servo et Sound & Smoke.
 
 ## Vue du PCB assemblé
@@ -24,6 +26,6 @@ Consulter la fiche A4 pour le raccordement I²C, le repérage des sorties, l'ali
 
 ## Fichiers de fabrication
 
-**État : aucun pack de fabrication publié pour le moment.**
+- [SX1509 — archive ZIP](SX1509.zip)
 
-Les fichiers de fabrication seront classés par révision matérielle lorsqu'ils seront disponibles.
+Vérifier la correspondance des fichiers de fabrication avec votre révision matérielle.

@@ -1,5 +1,7 @@
 # Extension POD360 pour TX16S — BURC
 
+**Français** · [English](README.en.md)
+
 Cette extension permet d'installer un [POD360](../POD360/) sur une radiocommande TX16S, avec une fixation **amovible par coulissement**.
 
 Le montage a été conçu pour réutiliser les trous existants de la radio : aucun perçage ni découpe de la TX16S n'est nécessaire. L'adaptateur interne sert de support de fixation à la glissière extérieure. Une fois la glissière vissée, le boîtier de l'extension peut être retiré et remis en place sans dévisser la glissière.
