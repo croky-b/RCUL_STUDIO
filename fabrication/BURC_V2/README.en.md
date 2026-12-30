@@ -36,6 +36,45 @@ This display is available on AliExpress. Search for **UEDX80480043E-WB-A** or ki
 
 The +5 V connection shown applies to the BURC V2 assembly: solder the wire to the left pad of D3, without bridging the diode's two pads.
 
+## Simplified RadioMaster TX16S connection via the JR bay
+
+This proposed arrangement allows BURC to plug into the TX16S JR bay without an AUX1 cable. It uses only three connections: **VBAT, GND and S.PORT**.
+
+### Power and signal
+
+| TX16S JR bay | Interface / BURC V2 |
+| --- | --- |
+| VBAT | IN+ of the MP1584 buck converter |
+| GND | MP1584 IN− and OUT−, BURC GND (common ground) |
+| S.PORT | GPIO17 (BURC SBUS output, TX16S trainer input) |
+| MP1584 OUT+ | +5 V on the left pad of BURC D3 |
+
+> [!IMPORTANT]
+> Do not connect JR bay VBAT directly to BURC. Adjust and measure the MP1584 output at **5 V** before connecting the screen. Do not bridge both D3 pads. Also check the available voltage under load and S.PORT logic levels.
+
+### EdgeTX and BURC configuration
+
+| Setting | Value |
+| --- | --- |
+| TX16S internal RF module | According to the receiver used |
+| TX16S external RF module | OFF |
+| EdgeTX trainer mode | Master / SBUS Module |
+| BURC radio input | None (`radio.input = none`) |
+| BURC radio output | Inverted SBUS — idle-low SBUS signal, to be verified with an oscilloscope |
+
+In this mode, EdgeTX powers the bay when the trainer interface is initialised, even though the external RF module is disabled. This behaviour is present in the source code of [EdgeTX 2.10.0](https://github.com/EdgeTX/edgetx/blob/v2.10.0/radio/src/trainer.cpp#L179-L205) and [EdgeTX 2.11.4](https://github.com/EdgeTX/edgetx/blob/v2.11.4/radio/src/trainer.cpp#L176-L209). See also the [EdgeTX Trainer manual](https://manual.edgetx.org/color-radios/model-settings/model-setup/trainer).
+
+Configure the model's EdgeTX mixers to use only the required BURC trainer channels, and check their operation in the channel monitor.
+
+### GPIO18: optional SBUS input
+
+GPIO18 input (TX16S to BURC) is not required for buttons, sliders, Xany/Sextet commands, touchscreen POD360 controls or physical POD360 controls in manual mode using AS5600 and ADS1115. It is required if BURC must receive transmitter joystick axes or a radio channel used as the POD power source.
+
+With the three-connection arrangement, leave GPIO18 disconnected, disable the radio input and **do not use POD modes that depend on incoming radio channels**.
+
+> [!NOTE]
+> **Validation status:** trainer mode compatibility and power switching have been verified in EdgeTX source code. The complete wiring still needs to be tested on TX16S MK1 and MK2 with BURC powered by the MP1584. Perform initial tests with propulsion and actuators disconnected.
+
 ## POD360 option — AS5600 management board
 
 ![POD360 expansion board assembly and wiring](../../impression-3d/BURC/Boitier/montage-carte-option-pod360.png)
