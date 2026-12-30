@@ -55,19 +55,29 @@ Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S. Il
 
 ### Configuration EdgeTX et BURC
 
+#### 1. Sur la radio TX16S — EdgeTX
+
+Dans les paramètres du modèle actif de la radiocommande :
+
 | Paramètre | Réglage |
 | --- | --- |
-| Module RF interne TX16S | Selon le récepteur utilisé |
-| Module RF externe TX16S | OFF |
-| Mode d'écolage EdgeTX | Master / SBUS Module |
-| Sortie radio BURC (GPIO17) | **SBUS OUT Futaba — TX non inversé** |
-| Entrée radio BURC (GPIO18) | Entrée désactivée |
-| Vitesse SBUS | NORMAL — 14 ms |
-| Répétitions supplémentaires | REP 2 — 3 trames par symbole |
-| Debug série radio | Non |
-
+| Module RF interne | Selon le récepteur utilisé |
+| Module RF externe | OFF |
+| Mode d'écolage | Master / SBUS Module |
 
 Configurer les voies d'écolage dans les mixages du modèle EdgeTX pour reprendre uniquement les voies de commandes BURC nécessaires, et vérifier leur fonctionnement dans le moniteur de voies.
+
+#### 2. Sur le PC — RCUL Studio Écrans
+
+Dans le modèle BURC, rubrique **Écolage et transmission · Ce modèle** :
+
+| Paramètre | Réglage |
+| --- | --- |
+| Sortie radio (GPIO17) | **SBUS OUT Futaba — TX non inversé** |
+| Entrée radio (GPIO18) | Entrée désactivée |
+| Vitesse SBUS | NORMAL — 14 ms |
+| Répétitions supplémentaires REP | REP 2 — 3 trames par symbole |
+| Debug série radio | Non |
 
 ### GPIO18 : entrée SBUS optionnelle
 

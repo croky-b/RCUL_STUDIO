@@ -54,21 +54,31 @@ This proposed arrangement allows BURC to plug into the TX16S JR bay without an A
 
 ### EdgeTX and BURC configuration
 
+#### 1. On the TX16S transmitter — EdgeTX
+
+In the transmitter's active model settings:
+
 | Setting | Value |
 | --- | --- |
-| TX16S internal RF module | According to the receiver used |
-| TX16S external RF module | OFF |
-| EdgeTX trainer mode | Master / SBUS Module |
-| BURC radio output (GPIO17) | **SBUS OUT Futaba — non-inverted TX** |
-| BURC radio input (GPIO18) | Disabled (`radio.input = none`) |
-| SBUS speed | NORMAL — 14 ms |
-| Additional repetitions | REP 2 — 3 frames per symbol |
-| Radio serial debug | No |
-
+| Internal RF module | According to the receiver used |
+| External RF module | OFF |
+| Trainer mode | Master / SBUS Module |
 
 In this mode, EdgeTX powers the bay when the trainer interface is initialised, even though the external RF module is disabled. This behaviour is present in the source code of [EdgeTX 2.10.0](https://github.com/EdgeTX/edgetx/blob/v2.10.0/radio/src/trainer.cpp#L179-L205) and [EdgeTX 2.11.4](https://github.com/EdgeTX/edgetx/blob/v2.11.4/radio/src/trainer.cpp#L176-L209). See also the [EdgeTX Trainer manual](https://manual.edgetx.org/color-radios/model-settings/model-setup/trainer).
 
 Configure the model's EdgeTX mixers to use only the required BURC trainer channels, and check their operation in the channel monitor.
+
+#### 2. On the PC — RCUL Studio Screens (Écrans)
+
+In the BURC model, under **Trainer and transmission · This model** (French interface: Écolage et transmission · Ce modèle):
+
+| Setting | Value |
+| --- | --- |
+| Radio output (GPIO17) | **SBUS OUT Futaba — non-inverted TX** |
+| Radio input (GPIO18) | Disabled (`radio.input = none`) |
+| SBUS speed | NORMAL — 14 ms |
+| Additional repetitions (REP) | REP 2 — 3 frames per symbol |
+| Radio serial debug | No |
 
 ### GPIO18: optional SBUS input
 
