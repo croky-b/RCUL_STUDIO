@@ -15,6 +15,9 @@
 
 - [Light & Servo — PDF A4 (3 pages)](../../documentation/Light_Servo/ls_A4.pdf)
 
+> [!IMPORTANT]
+> **Correction du marquage des prises L — révision 1.1B.** Le tableau de correspondance de la section 6 de la fiche A4 concerne l'ancien marquage du PCB. Sur la révision **1.1B**, le marquage a été corrigé : le numéro de la prise L correspond directement au numéro de sortie SX1509 dans RCUL Studio (L1 = sortie 1, …, L16 = sortie 16). Ne pas appliquer l'ancien tableau de conversion à cette révision.
+
 ## Fichiers de fabrication
 
 Ce dossier est réservé aux fichiers de fabrication des révisions matérielles de Light & Servo.
