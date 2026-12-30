@@ -125,12 +125,10 @@ SD/
 | Large custom icon | PNG, transparent background recommended | **56 × 56 px**, example `/ICONS/burc_001_56.png` |
 | Small custom icon | PNG, transparent background recommended | **32 × 32 px**, example `/ICONS/burc_001_32.png` |
 
-Specify the photo path explicitly in the Screens model (`model.image`, e.g. `/IMAGES/porto.png`). The JSON stores the path, not the image itself. This also avoids the legacy naming difference between `modèle1.png` and `modele1.png`.
+In RCUL Studio Screens, under **Models (Modèles)**, select the home-screen photo or enter its path on the SD card (e.g. `/IMAGES/porto.png`). The JSON file stores the image path; also copy the photo into the `IMAGES` folder.
 
 Screens automatically generates the 800 × 480 PNG boat-view background and both custom-icon sizes in its SD export ZIP. The JSON refers to the `_56.png` file, and BURC selects the `_32.png` version for small buttons. Home-screen photos currently need to be copied separately.
 
-> [!NOTE]
-> The actual configuration path is `/CONFIG/burc_config.json`. Some older on-screen help text incorrectly refers to `/burc_config.json` at the root. The legacy `/sextet/modele.json` path is only relevant for older configurations.
 
 ## POD360 option — AS5600 management board
 

@@ -125,12 +125,10 @@ SD/
 | Grande icône personnalisée | PNG, fond transparent conseillé | **56 × 56 px**, exemple `/ICONS/burc_001_56.png` |
 | Petite icône personnalisée | PNG, fond transparent conseillé | **32 × 32 px**, exemple `/ICONS/burc_001_32.png` |
 
-Dans le modèle Écrans, renseigner explicitement le chemin de la photo (`model.image`, par exemple `/IMAGES/porto.png`). Le JSON stocke le chemin, pas la photo. Cela évite également la différence entre les noms historiques `modèle1.png` et `modele1.png`.
+Dans RCUL Studio Écrans, rubrique **Modèles**, choisir la photo d'accueil ou renseigner son chemin sur la carte SD (par exemple `/IMAGES/porto.png`). Le fichier JSON contient le chemin de l'image ; copier également la photo dans le dossier `IMAGES`.
 
 Écrans génère automatiquement le fond PNG 800 × 480 des vues bateau et les deux tailles d'icônes personnalisées dans son archive SD. Le JSON référence le fichier `_56.png`, et le BURC choisit le fichier `_32.png` pour les petits boutons. Les photos d'accueil doivent actuellement être copiées séparément.
 
-> [!NOTE]
-> Le chemin réellement lu est `/CONFIG/burc_config.json`. Certains anciens écrans d'aide mentionnent à tort `/burc_config.json` à la racine. Le dossier historique `/sextet/modele.json` n'est utile que pour d'anciennes configurations.
 
 ## Option POD360 — carte de gestion des AS5600
 
