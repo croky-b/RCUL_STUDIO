@@ -19,6 +19,7 @@ La suite RCUL Studio permet de configurer, programmer et entretenir les cartes c
 ## Télécharger et commencer
 
 - **[Télécharger RCUL Studio 2.1 (ZIP, 88,2 Mo)](https://github.com/croky-b/RCUL_STUDIO/releases/download/V2.1/RCUL_Studio_Suite_2_1_distribution.zip)** — distribution complète.
+- **[Correctif RCUL Studio 2.2 (ZIP)](studio/RCUL_Studio_2_2_mise_a_niveau.zip?raw=1)** — mises à jour différentielles d'Écrans à partir de la V37.11. [Installation du correctif](studio/README.md#passer-à-studio-22--mises-à-jour-différentielles-décrans).
 - **[Dernière version publiée](https://github.com/croky-b/RCUL_STUDIO/releases/latest)** — accès aux téléchargements de la version la plus récente.
 - **[Firmwares et procédure de première installation](https://github.com/croky-b/RCUL_STUDIO_UPDATE)** — installation initiale sur une carte ESP32 et mises à jour ultérieures.
 - **[Documentation](documentation/README.md)** — guides et liens utiles.

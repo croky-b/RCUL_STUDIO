@@ -13,6 +13,16 @@ RCUL Studio 2.1 inclut :
 
 Sur Windows : extraire le ZIP entièrement, puis lancer `Ouvrir_RCUL_Studio.cmd` (Python 3 requis pour le lanceur local et les mises à jour intégrées). Utiliser Chrome ou Edge pour Web Serial. Le mode fichier via `Studio.html` permet d'ouvrir les applications HTML hors ligne, sans gestionnaire de mise à jour intégré.
 
-Le gestionnaire de mises à jour lit le [catalogue des applications](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/catalogue.studio.json). Cartes, Audio et Écrans peuvent être mis à jour indépendamment lorsqu'une nouvelle version a été publiée. Le lanceur, la Console et le Wiki sont mis à jour via une nouvelle distribution de la suite ou un correctif dédié.
+## Passer à Studio 2.2 — mises à jour différentielles d'Écrans
+
+**[Télécharger le correctif Studio 2.2 (ZIP)](RCUL_Studio_2_2_mise_a_niveau.zip?raw=1)** — à appliquer une seule fois après installation de la distribution 2.1.
+
+1. Fermer Studio et ses applications ouvertes.
+2. Extraire le correctif à la racine du dossier `RCUL_Studio` existant, à côté de `Ouvrir_RCUL_Studio.cmd`, en acceptant de remplacer les fichiers du lanceur. Le dossier `Applications` et les projets ne sont pas remplacés.
+3. Relancer Studio (version 2.2), puis cliquer sur **Mises à jour de Studio → Vérifier sur GitHub** et installer Écrans V37.11.
+
+Écrans utilise désormais son [catalogue de blocs différentiels](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/ecrans/catalogue.ecrans.json). Studio réutilise les blocs inchangés de la version déjà présente ; une installation complète reste possible avec ces mêmes blocs. Les empreintes SHA-256 sont vérifiées avant activation. Le HTML autonome reste utilisable hors connexion. Le passage de V37.10 à V37.11 réutilise 16 blocs sur 17 et télécharge 2,68 Mo.
+
+Le [catalogue existant](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/catalogue.studio.json) de Cartes et Audio reste inchangé. Le correctif inclut également `Publier_Ecrans.py` pour préparer les prochaines versions.
 
 Les firmwares sont indépendants des versions de Studio. Leur installation et leur mise à jour sont gérées depuis l'application Cartes.

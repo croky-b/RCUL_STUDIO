@@ -19,6 +19,7 @@ The RCUL Studio suite allows you to configure, program and maintain compatible b
 ## Download and get started
 
 - **[Download RCUL Studio 2.1 (ZIP, 88.2 MB)](https://github.com/croky-b/RCUL_STUDIO/releases/download/V2.1/RCUL_Studio_Suite_2_1_distribution.zip)** — complete distribution.
+- **[RCUL Studio 2.2 patch (ZIP)](studio/RCUL_Studio_2_2_mise_a_niveau.zip?raw=1)** — differential Screens updates from V37.11. [Patch installation](studio/README.en.md#upgrade-to-studio-22--differential-screens-updates).
 - **[Latest release](https://github.com/croky-b/RCUL_STUDIO/releases/latest)** — access the latest downloads.
 - **[Firmware and first-time installation procedure](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/README.en.md)** — initial installation on an ESP32 board and subsequent updates.
 - **[Documentation](documentation/README.en.md)** — guides and useful links.

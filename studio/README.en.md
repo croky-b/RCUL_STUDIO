@@ -13,6 +13,16 @@ RCUL Studio 2.1 includes:
 
 On Windows: extract the complete ZIP, then run `Ouvrir_RCUL_Studio.cmd` (Python 3 is required for the local launcher and integrated updates). Use Chrome or Edge for Web Serial. File mode via `Studio.html` lets you open the HTML applications offline, without the integrated update manager.
 
-The update manager reads the [application catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/catalogue.studio.json). Cartes, Audio and Écrans can be updated independently when a new version is published. The launcher, Console and Wiki are updated through a new suite distribution or a dedicated patch.
+## Upgrade to Studio 2.2 — differential Screens updates
+
+**[Download the Studio 2.2 patch (ZIP)](RCUL_Studio_2_2_mise_a_niveau.zip?raw=1)** — apply once after installing the 2.1 distribution.
+
+1. Close Studio and its open applications.
+2. Extract the patch to the existing `RCUL_Studio` folder, alongside `Ouvrir_RCUL_Studio.cmd`, and allow replacement of the launcher files. The `Applications` folder and projects are not replaced.
+3. Restart Studio (version 2.2), then choose **Mises à jour de Studio → Vérifier sur GitHub** (Studio updates → Check GitHub) and install Screens V37.11.
+
+Screens now uses its [differential block catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/ecrans/catalogue.ecrans.json). Studio reuses unchanged blocks from the version already installed; a full installation is also possible using the same blocks. SHA-256 hashes are verified before activation. The standalone HTML remains usable offline. The update from V37.10 to V37.11 reuses 16 of 17 blocks and downloads 2.68 MB.
+
+The existing [Cartes and Audio catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/catalogue.studio.json) is unchanged. The patch also includes `Publier_Ecrans.py` to prepare future Screens versions.
 
 Firmware is independent of Studio versions. Firmware installation and updates are managed from the Cartes application.
