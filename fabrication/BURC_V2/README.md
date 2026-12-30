@@ -63,8 +63,6 @@ Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S. Il
 | Entrée radio BURC | Aucune (`radio.input = none`) |
 | Sortie radio BURC | SBUS inversé — signal SBUS au repos bas, à vérifier à l'oscilloscope |
 
-Dans ce mode, EdgeTX active l'alimentation de la baie lorsque l'interface d'écolage est initialisée, malgré le module RF externe désactivé. Ce comportement est présent dans le code des versions [EdgeTX 2.10.0](https://github.com/EdgeTX/edgetx/blob/v2.10.0/radio/src/trainer.cpp#L179-L205) et [EdgeTX 2.11.4](https://github.com/EdgeTX/edgetx/blob/v2.11.4/radio/src/trainer.cpp#L176-L209). Voir également le [manuel EdgeTX — Trainer](https://manual.edgetx.org/color-radios/model-settings/model-setup/trainer).
-
 Configurer les voies d'écolage dans les mixages du modèle EdgeTX pour reprendre uniquement les voies de commandes BURC nécessaires, et vérifier leur fonctionnement dans le moniteur de voies.
 
 ### GPIO18 : entrée SBUS optionnelle
