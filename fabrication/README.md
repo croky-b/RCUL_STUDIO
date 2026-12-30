@@ -8,7 +8,7 @@
 - [Mini Light & Servo](Mini_Light_Servo/)
 - [Sound & Smoke S3](Sound_Smoke_S3/)
 - [BURC V2](BURC_V2/)
-- [BURC POD — extension POD360](BURC_POD/)
+- [BURC POD — extension POD360](Burc_pod/)
 - [Extension SX1509](SX1509/)
 
 Pour chaque révision publiée, vérifier les fichiers Gerber et de perçage, la nomenclature BOM, les fichiers de placement le cas échéant, les informations de montage et la compatibilité firmware. Ne pas commander un PCB en utilisant des fichiers provenant de révisions différentes.
