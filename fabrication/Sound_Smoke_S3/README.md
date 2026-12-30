@@ -2,6 +2,10 @@
 
 **Carte de simulation sonore et de gestion de fumée pour le modélisme radiocommandé, basée sur un ESP32-S3.**
 
+![Vue d'ensemble du PCB Sound & Smoke S3](Sound_Smoke_S3_PCB.png)
+
+*Illustration du PCB assemblé.*
+
 ## Fonctionnalités principales
 
 - Simulation sonore d'un ou de deux moteurs, en mode classique ou MultiRPM.
