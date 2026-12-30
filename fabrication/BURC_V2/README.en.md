@@ -65,8 +65,6 @@ This proposed arrangement allows BURC to plug into the TX16S JR bay without an A
 | Additional repetitions | REP 2 — 3 frames per symbol |
 | Radio serial debug | No |
 
-> [!IMPORTANT]
-> **Radio settings successfully tested on a TX16S: select SBUS OUT Futaba — non-inverted TX.** Do not select the inverted TX variant for this setup.
 
 In this mode, EdgeTX powers the bay when the trainer interface is initialised, even though the external RF module is disabled. This behaviour is present in the source code of [EdgeTX 2.10.0](https://github.com/EdgeTX/edgetx/blob/v2.10.0/radio/src/trainer.cpp#L179-L205) and [EdgeTX 2.11.4](https://github.com/EdgeTX/edgetx/blob/v2.11.4/radio/src/trainer.cpp#L176-L209). See also the [EdgeTX Trainer manual](https://manual.edgetx.org/color-radios/model-settings/model-setup/trainer).
 
