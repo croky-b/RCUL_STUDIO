@@ -20,6 +20,16 @@ Le réglage des cavaliers dépend du module ESP32 installé.
 
 *Les pontages sont représentés électriquement : se repérer aux numéros des pastilles sur le PCB, car les orientations des deux cavaliers diffèrent.*
 
+## Montage des connecteurs — vue de côté
+
+![Montage des connecteurs : signal, positif et GND](Mini_Light_Servo_Montage_connecteurs.png)
+
+- **Signal :** utiliser une queue de résistance coudée, formée et soudée.
+- **Positif :** sur le dessus du PCB.
+- **GND :** sur le dessous du PCB.
+
+Respecter l'ordre des trois broches : **signal / positif / GND**.
+
 ## Documentation et raccordement
 
 - [Mini Light & Servo — PDF A4 (2 pages)](../../documentation/Mini_Light_Servo/mini_A4.pdf)
