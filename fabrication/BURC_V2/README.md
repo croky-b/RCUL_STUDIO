@@ -37,9 +37,9 @@ Cet écran est proposé sur AliExpress. Rechercher la référence **UEDX80480043
 
 Le raccordement +5 V indiqué correspond au montage BURC V2 ; souder le fil sur la pastille gauche de D3, sans relier les deux pastilles de la diode.
 
-## Raccordement simplifié à la RadioMaster TX16S par la baie JR
+## Raccordement à la RadioMaster TX16S par la baie JR
 
-Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S, sans câble AUX1. Il utilise uniquement trois connexions : **VBAT, GND et S.PORT**.
+Ce montage permet d'envisager un BURC enfichable dans la baie JR de la TX16S. Il utilise uniquement trois connexions : **VBAT, GND et S.PORT**.
 
 ### Alimentation et signal
 
