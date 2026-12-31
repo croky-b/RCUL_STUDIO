@@ -2,6 +2,8 @@
 
 [Français](README.md) · **English**
 
+> [**Complete TX16S (EdgeTX) installation guide**](../../documentation/BURC_TX16S/README.en.md): wiring, trainer TR/CH mixes, Lua installation and commissioning.
+
 ## Touchscreen used
 
 | Specification | Reference |
