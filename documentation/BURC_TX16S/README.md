@@ -156,8 +156,6 @@ Si une analogique reste sur la voie commune, ne pas ajouter de mixage séparé. 
 | Interrupteur | --- (toujours actif) |
 | Courbe | Diff 0 % (linéaire) |
 
-Les autres réglages ne figurent pas sur cet écran principal. Si nécessaire, ouvrir les **options supplémentaires via la roue crantée** en bas de l'écran : conserver les délais et ralentissements à 0, ne pas appliquer de trim. Avec une seule ligne sur CH6, le multiplexage Ajouter (par défaut) ou Remplacer a le même effet ; il n'est pas nécessaire de le modifier. Il ne doit pas y avoir une autre ligne de mixage sur cette voie réservée.
-
 Voir [l'écran réel de configuration des mixages dans le manuel EdgeTX](https://manual.edgetx.org/color-radios/model-settings/inputs-mixes-and-outputs/mixes).
 
 6. Refaire exactement la même opération sur **CH7**, avec la source **TR7** et le nom BURCM2.
