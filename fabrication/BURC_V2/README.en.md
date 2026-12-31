@@ -86,9 +86,6 @@ GPIO18 input (TX16S to BURC) is not required for buttons, sliders, Xany/Sextet c
 
 With the three-connection arrangement, leave GPIO18 disconnected, disable the radio input and **do not use POD modes that depend on incoming radio channels**.
 
-> [!NOTE]
-> **Validation status:** the radio settings above have been tested on a TX16S. Trainer mode compatibility and power switching have been verified in EdgeTX source code. The complete three-wire arrangement and MP1584 power supply still need to be verified on both TX16S MK1 and MK2. Perform initial tests with propulsion and actuators disconnected.
-
 ## microSD card — configuration and images
 
 **[Download the BURC example SD card archive (ZIP)](BURC_SD_exemple.zip?raw=1)**
