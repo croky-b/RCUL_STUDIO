@@ -145,19 +145,20 @@ If an analogue value remains on the common channel, no separate mix is needed. T
 4. Under **Source**, select the trainer input category and choose **TR6** (equivalent label depending on language). Do not choose CH6 as the source.
 5. Apply the following settings and return to the mix list:
 
-![Example settings for CH6 mix](mixage.en.svg)
+![Main settings for CH6 mix](mixage.en.svg)
 
-| Mix field | Value |
+| Field on the main EdgeTX screen | Value |
 | --- | --- |
 | Name (optional) | BURCM1 |
 | Source | TR6 |
-| Weight | +100% |
+| Weight | 100% |
 | Offset | 0% |
-| Trim | No |
-| Curve | None (linear) |
-| Switch | None (always active) |
-| Multiplex | Replace |
-| Delay and slow | 0 |
+| Switch | --- (always active) |
+| Curve | Diff 0% (linear) |
+
+Other settings are not on this main screen. If needed, use the **gear button at the bottom of the screen** to access additional settings: keep delay and slow at 0, and do not apply trim. With a single mix line on CH6, Add (default) or Replace produces the same result; there is no need to change multiplex. No competing mix line should be on this reserved channel.
+
+See the [actual mix configuration screen in the EdgeTX manual](https://manual.edgetx.org/color-radios/model-settings/inputs-mixes-and-outputs/mixes).
 
 6. Repeat for **CH7**, with source **TR7** and name BURCM2.
 
