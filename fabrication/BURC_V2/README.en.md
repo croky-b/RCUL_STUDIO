@@ -50,7 +50,7 @@ BURC is not limited to the TX16S. BURC output and transmitter channel input are 
 You can also combine a SBUS output with CPPM input, or CPPM output with SBUS or UART Lua input, when the radio provides the required interfaces. A radio without EdgeTX does not need Lua if it provides a compatible SBUS or CPPM output. A trainer socket is not necessarily bidirectional.
 
 > [!WARNING]
-> **BURC GPIO17 and GPIO18 use 3.3 V logic. Never apply 5 V, VBAT or RS-232 levels to these pins.** If the radio output is 5 V, use suitable level translation, for example a 5 V-tolerant input buffer powered at 3.3 V ([SN74LVC1G125](https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf) with OE connected to GND). Check pinout, levels and polarity against the manufacturer's documentation. Connect a common ground. The display's 5 V supply (D3) is separate from the logic levels. See the [Espressif ESP32-S3 datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf).
+> **BURC GPIO17 and GPIO18 use 3.3 V logic. Never apply 5 V, VBAT or RS-232 levels to these pins.** If the radio output is 5 V, use suitable level translation. The display's 5 V supply (D3) is separate from the logic levels. See the [Espressif ESP32-S3 datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf).
 
 ### When is GPIO18 needed?
 
