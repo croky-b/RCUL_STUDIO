@@ -156,8 +156,6 @@ If an analogue value remains on the common channel, no separate mix is needed. T
 | Switch | --- (always active) |
 | Curve | Diff 0% (linear) |
 
-Other settings are not on this main screen. If needed, use the **gear button at the bottom of the screen** to access additional settings: keep delay and slow at 0, and do not apply trim. With a single mix line on CH6, Add (default) or Replace produces the same result; there is no need to change multiplex. No competing mix line should be on this reserved channel.
-
 See the [actual mix configuration screen in the EdgeTX manual](https://manual.edgetx.org/color-radios/model-settings/inputs-mixes-and-outputs/mixes).
 
 6. Repeat for **CH7**, with source **TR7** and name BURCM2.
