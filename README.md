@@ -19,7 +19,7 @@ La suite RCUL Studio permet de configurer, programmer et entretenir les cartes c
 ## Télécharger et commencer
 
 - **[Télécharger RCUL Studio 2.1 (ZIP, 88,2 Mo)](https://github.com/croky-b/RCUL_STUDIO/releases/download/V2.1/RCUL_Studio_Suite_2_1_distribution.zip)** — distribution complète.
-- **[Correctif RCUL Studio 2.2.1 (ZIP)](studio/RCUL_Studio_2_2_mise_a_niveau.zip?raw=1)** — mises à jour différentielles d'Écrans et ouverture directe avec les mises à jour intégrées. [Installation du correctif](studio/README.md).
+- **[Correctif RCUL Studio 2.2.2 (ZIP)](studio/RCUL_Studio_2_2_2_mise_a_niveau.zip?raw=1)** — mises à jour différentielles de Cartes, Audio et Écrans, avec ouverture directe et mises à jour intégrées. [Installation du correctif](studio/README.md).
 - **[Dernière version publiée](https://github.com/croky-b/RCUL_STUDIO/releases/latest)** — accès aux téléchargements de la version la plus récente.
 - **[Firmwares et procédure de première installation](https://github.com/croky-b/RCUL_STUDIO_UPDATE)** — installation initiale sur une carte ESP32 et mises à jour ultérieures.
 - **[Documentation](documentation/README.md)** — guides et liens utiles.
@@ -73,7 +73,7 @@ Merci à RC-NAVY et aux contributeurs de l'écosystème RCUL.
 
 1. Télécharger l'archive complète de Studio depuis la [dernière Release](https://github.com/croky-b/RCUL_STUDIO/releases/latest).
 2. Extraire entièrement l'archive dans un dossier accessible en écriture.
-3. Sur Windows, lancer `Ouvrir_RCUL_Studio.cmd` avec Python 3 installé. Après application du correctif 2.2.1, `Ouvrir_RCUL_Studio_Direct.cmd` permet également d'ouvrir Studio avec les mises à jour, sans choix du navigateur. Privilégier Chrome ou Edge pour les fonctions USB.
+3. Sur Windows, lancer `Ouvrir_RCUL_Studio.cmd` avec Python 3 installé. Après application du correctif 2.2.2, `Ouvrir_RCUL_Studio_Direct.cmd` permet également d'ouvrir Studio avec les mises à jour, sans choix du navigateur. Privilégier Chrome ou Edge pour les fonctions USB.
 4. Dans **Studio Cartes**, installer le firmware approprié pour une nouvelle carte, puis la configurer.
 5. Pour les évolutions futures, utiliser **Mises à jour de Studio** dans l'accueil ou **Mises à jour** dans Cartes pour les firmwares.
 

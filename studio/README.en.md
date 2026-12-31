@@ -13,13 +13,13 @@ RCUL Studio 2.1 includes:
 
 On Windows: extract the complete ZIP, then run `Ouvrir_RCUL_Studio.cmd` (Python 3 is required for the local launcher and integrated updates). Use Chrome or Edge for Web Serial. File mode via `Studio.html` lets you open the HTML applications offline, without the integrated update manager.
 
-## Upgrade to Studio 2.2.1 — differential Screens updates and direct launch
+## Upgrade to Studio 2.2.2 — differential updates for all three applications
 
-**[Download the Studio 2.2.1 patch (ZIP)](RCUL_Studio_2_2_mise_a_niveau.zip?raw=1)** — apply after installing the 2.1 distribution, or over an existing Studio 2.2 installation.
+**[Download the Studio 2.2.2 patch (ZIP)](RCUL_Studio_2_2_2_mise_a_niveau.zip?raw=1)** — apply after installing the 2.1 distribution, or over an existing Studio 2.2 or 2.2.1 installation.
 
 1. Close Studio and its open applications.
 2. Extract the patch to the existing `RCUL_Studio` folder, alongside `Ouvrir_RCUL_Studio.cmd`, and allow replacement of the launcher files. The `Applications` folder and projects are not replaced.
-3. Restart Studio (version 2.2.1), then choose **Mises à jour de Studio → Vérifier sur GitHub** (Studio updates → Check GitHub) and install Screens V37.11 if needed.
+3. Restart Studio (version 2.2.2), then choose **Mises à jour de Studio → Vérifier sur GitHub** (Studio updates → Check GitHub) and install Audio 1.3, Boards 0.138 or Screens V37.13 as offered.
 
 ### Two launch shortcuts
 
@@ -27,8 +27,8 @@ On Windows: extract the complete ZIP, then run `Ouvrir_RCUL_Studio.cmd` (Python 
 - `Ouvrir_RCUL_Studio_Direct.cmd`: starts the same local server directly in the saved browser (or the default Windows browser), without the browser selector. Updates and Console are available in both modes.
 - `Studio.html`: offline file mode, without the update manager. To use integrated updates, use either launcher shortcut (Python 3 required).
 
-Screens now uses its [differential block catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/ecrans/catalogue.ecrans.json). Studio reuses unchanged blocks from the version already installed; a full installation is also possible using the same blocks. SHA-256 hashes are verified before activation. The standalone HTML remains usable offline. The update from V37.10 to V37.11 reuses 16 of 17 blocks and downloads 2.68 MB.
+**Boards, Audio and Screens** now support block-based transport. Studio automatically reuses unchanged blocks from the installed version; a complete installation is possible using the same blocks. SHA-256 hashes are verified before activation. The standalone HTML remains usable offline. The Audio 1.2 → 1.3 update reuses 7 of 9 blocks and downloads only 3.70 MB in the local test.
 
-The existing [Cartes and Audio catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/catalogue.studio.json) is unchanged. The patch also includes `Publier_Ecrans.py` to prepare future Screens versions.
+Catalogues: [Audio](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/audio/catalogue.audio.json), [Screens](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/ecrans/catalogue.ecrans.json) and [classic catalogue](https://github.com/croky-b/RCUL_STUDIO_UPDATE/blob/main/studio/catalogue.studio.json). Boards currently uses the classic catalogue; future versions can also be published in blocks. The patch includes `Publier_Application.py` to prepare all three applications.
 
 Firmware is independent of Studio versions. Firmware installation and updates are managed from the Cartes application.
