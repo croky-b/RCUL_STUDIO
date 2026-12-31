@@ -3,6 +3,8 @@
 **Français** · [English](README.en.md)
 
 
+> [**Guide complet d'installation sur TX16S (EdgeTX)**](../../documentation/BURC_TX16S/) : câblage, mixages d'écolage TR/CH, installation Lua et mise en service.
+
 ## Écran tactile utilisé
 
 | Caractéristique | Référence |
