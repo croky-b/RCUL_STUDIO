@@ -6,6 +6,10 @@
 - [Installation de RCUL Studio](../studio/)
 - [Fichiers de fabrication](../fabrication/)
 
+## Guides d'installation et de configuration
+
+- [Installer BURC V2 sur RadioMaster TX16S (EdgeTX) — câblage, mixages TR/CH, Lua et mise en service](BURC_TX16S/README.md)
+
 ## Présentation des cartes
 
 - [Sound & Smoke S3 — fonctionnalités et présentation](Sound_Smoke_S3.md)
