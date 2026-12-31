@@ -51,7 +51,7 @@ Le BURC n'est pas réservé à la TX16S. La sortie du BURC et l'entrée des voie
 Il est également possible de combiner une sortie SBUS avec une entrée CPPM, ou une sortie CPPM avec une entrée SBUS ou UART Lua, si la radio dispose des interfaces correspondantes. Une radio sans EdgeTX n'a pas besoin de Lua lorsqu'elle fournit une sortie SBUS ou CPPM compatible. Une prise d'écolage n'est pas nécessairement bidirectionnelle.
 
 > [!WARNING]
-> **Les GPIO17 et GPIO18 du BURC sont des signaux logiques 3,3 V. Ne jamais leur appliquer du 5 V, VBAT ou un niveau RS-232.** Si une sortie de radio délivre du 5 V, intercaler une adaptation de niveau adaptée au signal, par exemple un buffer à entrée tolérante au 5 V alimenté en 3,3 V ([SN74LVC1G125](https://www.ti.com/lit/ds/symlink/sn74lvc1g125.pdf) avec OE à GND). Vérifier le brochage, le niveau et la polarité auprès de la documentation du fabricant. Relier les masses. L'alimentation de l'écran à 5 V (D3) est indépendante des niveaux logiques. Voir la [fiche ESP32-S3 d'Espressif](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf).
+> **Les GPIO17 et GPIO18 du BURC sont des signaux logiques 3,3 V. Ne jamais leur appliquer du 5 V, VBAT ou un niveau RS-232.** Si une sortie de radio délivre du 5 V, intercaler une adaptation de niveau adaptée au signal. L'alimentation de l'écran à 5 V (D3) est indépendante des niveaux logiques. Voir la [fiche ESP32-S3 d'Espressif](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf).
 
 ### Quand GPIO18 est-il nécessaire ?
 
