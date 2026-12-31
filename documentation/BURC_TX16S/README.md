@@ -145,19 +145,20 @@ Si une analogique reste sur la voie commune, ne pas ajouter de mixage séparé. 
 4. Dans **Source**, sélectionner la catégorie des entrées d'écolage / Trainer et choisir **TR6** (libellé équivalent selon la langue EdgeTX). Ne pas choisir CH6 comme source.
 5. Appliquer les paramètres suivants, puis revenir à la liste :
 
-![Exemple de réglage de la ligne CH6](mixage.fr.svg)
+![Réglages principaux de la ligne CH6](mixage.fr.svg)
 
-| Champ du mixage | Valeur |
+| Champ sur l'écran principal EdgeTX | Valeur |
 | --- | --- |
 | Nom (facultatif) | BURCM1 |
 | Source | TR6 |
-| Ratio / Weight | +100 % |
+| Ratio / Weight | 100 % |
 | Décalage / Offset | 0 % |
-| Trim | Non |
-| Courbe | Aucune (linéaire) |
-| Interrupteur | Aucun (toujours actif) |
-| Multiplexage | Remplacer |
-| Délais et ralentissements | 0 |
+| Interrupteur | --- (toujours actif) |
+| Courbe | Diff 0 % (linéaire) |
+
+Les autres réglages ne figurent pas sur cet écran principal. Si nécessaire, ouvrir les **options supplémentaires via la roue crantée** en bas de l'écran : conserver les délais et ralentissements à 0, ne pas appliquer de trim. Avec une seule ligne sur CH6, le multiplexage Ajouter (par défaut) ou Remplacer a le même effet ; il n'est pas nécessaire de le modifier. Il ne doit pas y avoir une autre ligne de mixage sur cette voie réservée.
+
+Voir [l'écran réel de configuration des mixages dans le manuel EdgeTX](https://manual.edgetx.org/color-radios/model-settings/inputs-mixes-and-outputs/mixes).
 
 6. Refaire exactement la même opération sur **CH7**, avec la source **TR7** et le nom BURCM2.
 
