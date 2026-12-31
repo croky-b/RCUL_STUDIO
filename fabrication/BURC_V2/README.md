@@ -85,10 +85,6 @@ L'entrée GPIO18 (TX16S vers BURC) n'est pas nécessaire pour les boutons, curse
 
 Avec le montage à trois connexions, laisser GPIO18 non connecté, désactiver l'entrée radio et **ne pas utiliser les modes POD dépendant des voies radio entrantes**.
 
-> [!NOTE]
-> Le réglage radio ci-dessus a été validé sur une TX16S. Le montage complet à trois fils et l'alimentation par MP1584 restent à vérifier sur les deux générations TX16S MK1 et MK2. Effectuer les premiers essais avec la propulsion et les actionneurs déconnectés.
-
-
 ## Carte microSD — configuration et images
 
 **[Télécharger l'archive SD BURC d'exemple (ZIP)](BURC_SD_exemple.zip?raw=1)**
