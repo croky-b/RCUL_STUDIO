@@ -2,19 +2,21 @@
 
 [Français](README.md) · **English**
 
-This guide starts with a new BURC and a TX16S model. It explains how to send RCUL touchscreen commands to a boat through the transmitter, keep the normal stick controls and, when needed, return radio axes to BURC through AUX1 and Lua.
+This guide starts with a new BURC and a TX16S model. It explains how to send RCUL touchscreen commands to a boat through the transmitter, keep the normal stick controls and, when needed, return radio axes to BURC through AUX1 or AUX2 and Lua.
 
 ## 1. Understand the two links
 
 ![TX16S and BURC wiring](../../fabrication/BURC_V2/liaison-lua.en.svg)
 
+*The diagram shows AUX1; on the TX16S MK2, J2/AUX2 can provide the same UART link.*
+
 - **GPIO17 → JR bay S.PORT**: BURC sends Xany or Sextet messages to the transmitter's SBUS trainer input. The transmitter sends them to the boat's receiver using its normal RF module.
-- **AUX1 TX → GPIO18** (optional): Lua returns the radio's 16 output channels to BURC, particularly joystick axes and POD360 power. This cable is unnecessary for touchscreen buttons and sliders or physical POD controls in manual AS5600/ADS1115 mode.
+- **AUX1 or AUX2 (actual TX) → GPIO18** (optional): Lua returns the radio's 16 output channels to BURC, particularly joystick axes and POD360 power. This cable is unnecessary for touchscreen buttons and sliders or physical POD controls in manual AS5600/ADS1115 mode.
 - BURC is an additional command source; it does not replace the transmitter, receiver or normal mixes.
 
 ## 2. Hardware and software
 
-- RadioMaster TX16S running EdgeTX with **Master / SBUS Module** mode. For Lua, AUX1 must support **LUA** mode.
+- RadioMaster TX16S running EdgeTX with **Master / SBUS Module** mode. For Lua, AUX1 or AUX2 must support **LUA** mode.
 - VIEWE BURC V2 display `UEDX80480043E-WB-A`, ESP32-S3, **800 × 480** pixels (not the 480 × 272 version).
 - MP1584 buck converter, wiring, BURC microSD card and the TX16S's usual EdgeTX SD card.
 - [RCUL Studio](https://github.com/croky-b/RCUL_STUDIO/releases/latest), **Boards (Cartes)** and **Screens (Écrans)** applications.
@@ -43,13 +45,25 @@ With both devices powered off, make the following connections. Use the [BURC con
 | JR GND | MP1584 IN−/OUT− and BURC GND |
 | JR S.PORT | GPIO17 (BURC SBUS output) |
 | MP1584 OUT+ | +5 V at the left pad of BURC D3 |
-| AUX1 TX (optional) | GPIO18 (BURC Lua input) |
-| AUX1 GND (optional) | Common GND |
+| AUX1 or J2/AUX2: actual TX (optional) | GPIO18 (BURC Lua input) |
+| AUX1 or J2/AUX2: GND (optional) | Common GND |
 
 > [!WARNING]
-> **GPIO17 and GPIO18: 3.3 V logic only.** Never apply 5 V or VBAT to these pins. The 5 V power supply goes only to the specified D3 pad; do not bridge both D3 pads. Adjust and measure MP1584 output to 5 V before connecting the display. Use level translation for any interface with a 5 V logic output. Do not connect AUX1 RX or +5 V to BURC.
+> **GPIO17 and GPIO18: 3.3 V logic only.** Never apply 5 V or VBAT to these pins. The 5 V power supply goes only to the specified D3 pad; do not bridge both D3 pads. Adjust and measure MP1584 output to 5 V before connecting the display. Use level translation for any interface with a 5 V logic output. Do not connect the actual RX input or AUX power pin to BURC.
 
 Do not parallel two 5 V supplies unless specifically designed for it. When connecting USB for programming or diagnostics, respect the display's permitted power arrangement.
+
+### Choose the UART connection: AUX1 or AUX2
+
+| Option | Connection |
+| --- | --- |
+| **AUX2 (TX16S MK2) — no soldering on the mainboard** | Use the internal four-pin J2 connector (MX1.25) with a matching cable. Connect actual TX to GPIO18 and GND to common ground. Leave the other two pins disconnected. |
+| **AUX1 — alternative** | Use AUX1 TX and ground. For internal wiring, solder the two wires to the identified AUX1 points on the mainboard with the transmitter switched off and the battery disconnected. This option allows the Bluetooth-enabled EdgeTX firmware to be retained if desired. |
+
+> [!IMPORTANT]
+> The RX and TX labels are reversed on the documented MK2 J2 connector: the actual TX output is marked RX. Check your mainboard revision's pinout before connecting. See the [J2 wiring documented by Head Tracker](https://headtracker.gitbook.io/head-tracker/getting-started/wiring/option-3-bridged/radio-master-tx16s-mk2). Both options use the same BURC GPIO18 input; never connect the two TX outputs together.
+
+If AUX2 is not listed in Hardware settings, follow the EdgeTX procedure in section 8.
 
 ## 5. Configure RF and trainer mode on TX16S
 
@@ -71,7 +85,7 @@ The **SYS → Trainer** menu is for substituting a student's four stick axes. It
 
 In **RCUL Studio Screens**, open/create the BURC model and select **Trainer and transmission · This model**.
 
-| Setting | JR bay only | JR bay + AUX1 Lua |
+| Setting | JR bay only | JR bay + AUX1 or AUX2 Lua |
 | --- | --- | --- |
 | GPIO17 output | SBUS OUT Futaba — non-inverted TX | SBUS OUT Futaba — non-inverted TX |
 | GPIO18 input | Input disabled | UART — EdgeTX Lua (AUX1) |
@@ -183,6 +197,23 @@ If BURC outputs M1 on channel 6 but it must arrive at CH10 on the receiver, crea
 
 This section is optional. For touchscreen commands only, keep **Input disabled**.
 
+### Free AUX2 if Bluetooth occupies the port (TX16S MK2)
+
+J2/AUX2 can be used for Lua when EdgeTX firmware is built **without Bluetooth support**. Physically omitting a Bluetooth module or turning Bluetooth off in settings is not enough: with `BLUETOOTH=YES`, AUX2 is reserved and disappears from the Hardware menu. In EdgeTX 2.12.6 for TX16S, Bluetooth is disabled by default and AUX2 is enabled ([EdgeTX source code](https://github.com/EdgeTX/edgetx/blob/v2.12.6/radio/src/targets/horus/CMakeLists.txt)).
+
+If AUX2 is missing and you want to use J2:
+
+1. Back up the entire transmitter SD card (models, settings and scripts) and keep a copy of the current firmware. Keep all actuators unpowered.
+2. Open [EdgeTX Buddy — CloudBuild](https://buddy.edgetx.org/#/flash?source=cloudbuild) in Chrome or Edge. Select a compatible stable version (2.12.6 in this procedure), then **RadioMaster TX16S / TX16S Mark II**.
+3. Select your preferred language flag, if needed. **Do not add the Bluetooth flag** (or remove it using the − button if present). It is disabled by default for this target; YES enables it and hides AUX2.
+4. With the transmitter fully switched off, connect its top USB-C port to the PC to enter DFU mode. Do not touch the trims or power button.
+5. Click **Flash via USB**, select **STM32 BOOTLOADER (0483:DF11)**, then start flashing. If Windows shows an exclamation mark next to STM32 BOOTLOADER, follow [EdgeTX driver troubleshooting](https://manual.edgetx.org/installing-and-updating-edgetx/having-trouble-updating) (ImpulseRC Driver Fixer). Wait for the completion confirmation before disconnecting USB.
+6. Start the TX16S normally, update its SD content if necessary while retaining models and scripts, then check **SYS → Hardware**: AUX2 is available when the firmware does not reserve it for Bluetooth. Check radio settings, channels and models before operating the boat again.
+
+If Bluetooth support must be retained, use AUX1 with the internal soldered connection described in section 4. No transmitter firmware change is necessary for that option if AUX1 already supports LUA.
+
+### Install and enable the RCUL script
+
 1. [Download rcul.lua](../../fabrication/BURC_V2/rcul.lua?raw=1). The filename must be exactly `rcul.lua`.
 2. Connect TX16S in USB storage mode or insert its microSD card into the PC. Copy to **the transmitter's SD card**:
    
@@ -190,7 +221,7 @@ This section is optional. For touchscreen commands only, keep **Input disabled**
    SCRIPTS/FUNCTIONS/rcul.lua
    ```
 
-3. On the radio, press **SYS → Hardware → Serial Port**, and set **AUX1 = LUA**. Do not assign a second port to LUA. Port Power may remain off if unused.
+3. On the radio, press **SYS → Hardware → Serial Port**, and set **AUX2 = LUA** for J2 on the MK2, or **AUX1 = LUA** if using AUX1 wiring. Do not assign a second port to LUA. Port Power may remain off if unused.
 4. Press **MDL → Special Functions** and add the illustrated setting:
 
 ![Lua special function settings](../../fabrication/BURC_V2/fonction-lua.en.svg)
@@ -203,7 +234,7 @@ This section is optional. For touchscreen commands only, keep **Input disabled**
 | Repeat | ON if offered |
 | Enable | Yes |
 
-5. In Screens, select **UART — EdgeTX Lua (AUX1)** for the model.
+5. In Screens, select **UART — EdgeTX Lua (AUX1)** for the model. This label identifies the BURC UART/Lua mode and also applies to AUX2. The `rcul.lua` script does not select a fixed port number and the BURC firmware is unchanged.
 6. In BURC's POD settings, assign the **radio output channels CH1 to CH16** corresponding to the desired joystick axes or power. These are not TR channel numbers. For example, if CH3 carries throttle, select 3 for the power source when it should follow throttle. Do not assign a channel carrying an RCUL message to a joystick axis.
 
 The script transmits the 16 final EdgeTX mixer output values around 20 times per second, at 115200 baud, 8N1 non-inverted. It does not add another RF channel. Avoid launching a standalone script during operation, as it may suspend function scripts.
@@ -226,10 +257,10 @@ Start **with propulsion and actuators disconnected**, with matching EdgeTX and B
 | Radio alone | Normal throttle and rudder channels respond to usual controls. |
 | BURC on | TX16S channel monitor shows used trainer-mapped channels. Xany/Sextet bars can vary rapidly: they carry symbols, not on/off states. |
 | BURC button or slider | Receiving board decodes the corresponding contact or proportional value. |
-| With AUX1 Lua | BURC serial debug at 115200 baud shows `[LUA RX] LIVE`, approximately +20 valid frames/s and `[LUA CH]` shows channel values. |
+| With AUX1 or AUX2 Lua | BURC serial debug at 115200 baud shows `[LUA RX] LIVE`, approximately +20 valid frames/s and `[LUA CH]` shows channel values. |
 | Standard CH3 movement | Approximately 173 to 1811, centre 992. Verify the actual channel assigned to a joystick or power source. |
-| Disconnect AUX1 only | After 250 ms without a valid frame, `WAIT/LOST` appears and commands relying on radio input enter their safe behaviour. Touchscreen commands continue to be sent. |
-| Reconnect AUX1 | Automatically returns to `LIVE` with channel values. |
+| Disconnect UART cable only | After 250 ms without a valid frame, `WAIT/LOST` appears and commands relying on radio input enter their safe behaviour. Touchscreen commands continue to be sent. |
+| Reconnect UART | Automatically returns to `LIVE` with channel values. |
 
 Zero power applies to POD power relying on incoming radio channels; it does not replace receiver or propulsion controller failsafe. Configure those separately and check radio-link loss with actuators disconnected. Reconnect actuators only after these checks, then disable radio serial debug if not needed.
 
@@ -241,7 +272,8 @@ Zero power applies to POD power relying on incoming radio channels; it does not 
 | No trainer input in the mix | Check model trainer mode, BURC power, S.PORT to GPIO17 wiring and signal polarity. |
 | TR6 works but CH6 does not | Check CH6 mix: TR6 source, 100% weight, no curve, no competing mix. |
 | Channels move but board receives no RCUL command | Check receiving protocol, message format and channel in Boards, EdgeTX output limits/reversal and RF channel count. |
-| `[LUA RX] WAIT/LOST` | Check GPIO18, AUX1 TX and ground, AUX1=LUA, script on radio SD, special function ON and enabled. |
+| `[LUA RX] WAIT/LOST` | Check GPIO18, actual TX and ground, selected AUX port = LUA, script on radio SD, special function ON and enabled. |
+| AUX2 missing in Hardware settings | Check whether EdgeTX was built with Bluetooth support; follow the CloudBuild procedure in section 8 or use AUX1. |
 | rcul not listed in Special Functions | Check `/SCRIPTS/FUNCTIONS/rcul.lua`, extension and restart EdgeTX. |
 | UART Lua cannot be selected | Update BURC and Screens to versions offering this mode. |
 | POD joystick does not respond | Check debug values, assign transmitter CH output channels, not TR sources, in POD settings. |
