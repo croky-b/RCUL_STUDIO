@@ -2,19 +2,21 @@
 
 **Français** · [English](README.en.md)
 
-Ce guide part d'un BURC neuf et d'un modèle TX16S. Il explique comment envoyer les commandes tactiles RCUL à un bateau par la radio, conserver les commandes habituelles des manches et, si nécessaire, renvoyer les axes de la radio au BURC avec AUX1 et Lua.
+Ce guide part d'un BURC neuf et d'un modèle TX16S. Il explique comment envoyer les commandes tactiles RCUL à un bateau par la radio, conserver les commandes habituelles des manches et, si nécessaire, renvoyer les axes de la radio au BURC avec AUX1 ou AUX2 et Lua.
 
 ## 1. Comprendre les deux liaisons
 
 ![Schéma des liaisons TX16S et BURC](../../fabrication/BURC_V2/liaison-lua.fr.svg)
 
+*Le schéma représente AUX1 ; sur TX16S MK2, J2/AUX2 peut assurer exactement la même liaison UART.*
+
 - **GPIO17 → S.PORT de la baie JR** : le BURC envoie ses messages Xany ou Sextet à l'entrée d'écolage de la radio au format SBUS. La radio les transmet au récepteur du bateau via son module RF habituel.
-- **AUX1 TX → GPIO18** (facultatif) : la radio renvoie ses 16 voies de sortie au BURC via le script Lua, notamment les axes et la puissance des POD360. Ce câble n'est pas nécessaire pour les boutons, curseurs et commandes tactiles ou les POD physiques en mode manuel AS5600/ADS1115.
+- **AUX1 ou AUX2 (TX réel) → GPIO18** (facultatif) : la radio renvoie ses 16 voies de sortie au BURC via le script Lua, notamment les axes et la puissance des POD360. Ce câble n'est pas nécessaire pour les boutons, curseurs et commandes tactiles ou les POD physiques en mode manuel AS5600/ADS1115.
 - Le BURC est une source de commandes supplémentaire ; il ne remplace ni la radio, ni le récepteur, ni les mixages habituels.
 
 ## 2. Matériel et logiciels
 
-- RadioMaster TX16S avec EdgeTX et le mode **Master / SBUS Module** disponible. Pour l'option Lua, un port AUX1 configurable en **LUA** est nécessaire.
+- RadioMaster TX16S avec EdgeTX et le mode **Master / SBUS Module** disponible. Pour l'option Lua, un port AUX1 ou AUX2 configurable en **LUA** est nécessaire.
 - Écran BURC V2 VIEWE `UEDX80480043E-WB-A`, ESP32-S3, **800 × 480** pixels (pas la version 480 × 272).
 - Régulateur abaisseur MP1584, câbles et carte microSD pour le BURC ; carte SD EdgeTX habituelle dans la TX16S.
 - [RCUL Studio](https://github.com/croky-b/RCUL_STUDIO/releases/latest), applications **Cartes** et **Écrans**.
@@ -43,13 +45,25 @@ Radio et BURC éteints, effectuer les connexions suivantes. Utiliser le [repéra
 | JR GND | MP1584 IN−/OUT− et GND BURC |
 | JR S.PORT | GPIO17 (sortie SBUS du BURC) |
 | MP1584 OUT+ | +5 V sur la pastille gauche de D3 du BURC |
-| AUX1 TX (facultatif) | GPIO18 (entrée Lua du BURC) |
-| AUX1 GND (facultatif) | GND commun |
+| AUX1 ou J2/AUX2 : TX réel (facultatif) | GPIO18 (entrée Lua du BURC) |
+| AUX1 ou J2/AUX2 : GND (facultatif) | GND commun |
 
 > [!WARNING]
-> **GPIO17 et GPIO18 : logique 3,3 V uniquement.** Ne jamais appliquer de 5 V ou VBAT à ces broches. Le +5 V d'alimentation va uniquement au point D3 prévu ; ne pas ponter les deux pastilles de D3. Régler et mesurer le MP1584 à 5 V avant de connecter l'écran. Pour une radio ou une interface délivrant 5 V en sortie logique, utiliser une adaptation de niveau. Ne pas relier RX ou +5 V d'AUX1 au BURC.
+> **GPIO17 et GPIO18 : logique 3,3 V uniquement.** Ne jamais appliquer de 5 V ou VBAT à ces broches. Le +5 V d'alimentation va uniquement au point D3 prévu ; ne pas ponter les deux pastilles de D3. Régler et mesurer le MP1584 à 5 V avant de connecter l'écran. Pour une radio ou une interface délivrant 5 V en sortie logique, utiliser une adaptation de niveau. Ne pas relier l'entrée RX réelle ni la broche d'alimentation du port AUX au BURC.
 
 Ne pas mettre en parallèle deux alimentations 5 V non prévues pour cela. Pour un branchement USB de programmation ou de diagnostic, respecter l'alimentation autorisée de l'écran.
+
+### Choisir le raccordement UART : AUX1 ou AUX2
+
+| Solution | Raccordement |
+| --- | --- |
+| **AUX2 (TX16S MK2) — sans soudure sur la carte mère** | Utiliser le connecteur interne J2 à 4 broches (MX1.25) avec le câble adapté. Connecter le TX réel à GPIO18 et GND à la masse commune. Laisser les deux autres broches déconnectées. |
+| **AUX1 — solution alternative** | Récupérer le signal TX et la masse d'AUX1. Pour un câblage interne, souder les deux fils sur les points AUX1 identifiés de la carte mère, radio éteinte et batterie débranchée. Cette solution permet de conserver le firmware EdgeTX avec Bluetooth si souhaité. |
+
+> [!IMPORTANT]
+> Sur le connecteur J2 documenté de la MK2, les indications RX et TX de la sérigraphie sont inversées : la sortie TX réelle est indiquée RX. Vérifier le brochage de la révision de carte mère avant tout raccordement. Voir le [câblage J2 documenté par Head Tracker](https://headtracker.gitbook.io/head-tracker/getting-started/wiring/option-3-bridged/radio-master-tx16s-mk2). Les deux solutions utilisent la même entrée GPIO18 du BURC ; ne jamais raccorder les deux sorties TX ensemble.
+
+Si le menu Matériel ne propose pas AUX2, suivre la procédure EdgeTX ci-dessous (section 8).
 
 ## 5. Configurer la TX16S : RF et écolage
 
@@ -71,7 +85,7 @@ Le menu **SYS → Écolage (Trainer)**, qui sert à substituer les quatre manche
 
 Dans **RCUL Studio Écrans**, ouvrir ou créer un modèle BURC, puis **Écolage et transmission · Ce modèle**.
 
-| Paramètre | Baie JR seule | Baie JR + AUX1 Lua |
+| Paramètre | Baie JR seule | Baie JR + AUX1 ou AUX2 Lua |
 | --- | --- | --- |
 | Sortie GPIO17 | SBUS OUT Futaba — TX non inversé | SBUS OUT Futaba — TX non inversé |
 | Entrée GPIO18 | Entrée désactivée | UART — EdgeTX Lua (AUX1) |
@@ -183,6 +197,23 @@ Si M1 sort du BURC sur la voie 6 mais doit arriver sur CH10 du récepteur, crée
 
 Cette section est facultative. Pour les commandes tactiles uniquement, conserver **Entrée désactivée**.
 
+### Libérer AUX2 si le Bluetooth occupe ce port (TX16S MK2)
+
+Le connecteur J2/AUX2 est utilisable avec Lua si le firmware EdgeTX a été compilé **sans le support Bluetooth**. L'absence physique d'un module Bluetooth ou sa désactivation dans les réglages ne suffit pas : si le firmware inclut `BLUETOOTH=YES`, AUX2 est réservé et disparaît du menu Matériel. Avec EdgeTX 2.12.6 pour TX16S, Bluetooth est désactivé par défaut et AUX2 est activé ([code source EdgeTX](https://github.com/EdgeTX/edgetx/blob/v2.12.6/radio/src/targets/horus/CMakeLists.txt)).
+
+Si AUX2 est absent et que l'on souhaite utiliser J2 :
+
+1. Sauvegarder intégralement la carte SD de la radio (modèles, réglages et scripts) et conserver une copie du firmware actuel. Garder les actionneurs hors tension.
+2. Ouvrir [EdgeTX Buddy — CloudBuild](https://buddy.edgetx.org/#/flash?source=cloudbuild) dans Chrome ou Edge. Sélectionner la version stable compatible (2.12.6 lors de cette procédure), puis **RadioMaster TX16S / TX16S Mark II**.
+3. Dans les drapeaux, choisir la langue FR si souhaité. **Ne pas ajouter le drapeau Bluetooth** (ou le supprimer avec le bouton − s'il est présent). Pour cette cible, il est désactivé par défaut ; le choix OUI l'activerait et masquerait AUX2.
+4. Radio complètement éteinte, brancher l'USB-C supérieur de la TX16S au PC en mode DFU, sans toucher aux trims ni au bouton Power.
+5. Cliquer sur **Flash via USB**, sélectionner **STM32 BOOTLOADER (0483:DF11)**, puis lancer le flash. Si Windows affiche un point d'exclamation sur STM32 BOOTLOADER, suivre le [dépannage des pilotes EdgeTX](https://manual.edgetx.org/installing-and-updating-edgetx/having-trouble-updating) (ImpulseRC Driver Fixer). Attendre la confirmation de fin avant de débrancher l'USB.
+6. Redémarrer normalement la TX16S, actualiser la SD si nécessaire en conservant les modèles et les scripts, puis vérifier **SYS → Matériel** : AUX2 est disponible lorsque le firmware ne réserve pas ce port au Bluetooth. Vérifier les réglages, les voies et les modèles avant toute remise en service.
+
+Si le support Bluetooth doit être conservé, utiliser AUX1 avec le raccordement interne par soudure décrit en section 4 ; aucun changement de firmware radio n'est nécessaire pour cette solution si AUX1 propose déjà le mode LUA.
+
+### Installer et activer le script RCUL
+
 1. [Télécharger rcul.lua](../../fabrication/BURC_V2/rcul.lua?raw=1). Le nom doit être exactement `rcul.lua`.
 2. Connecter la TX16S en mode stockage USB, ou insérer sa carte microSD dans le PC. Copier le fichier dans **la carte SD de la radio** :
    
@@ -190,7 +221,7 @@ Cette section est facultative. Pour les commandes tactiles uniquement, conserver
    SCRIPTS/FUNCTIONS/rcul.lua
    ```
 
-3. Sur la radio, appuyer sur **SYS → Matériel (Hardware) → Port série (Serial Port)** et choisir **AUX1 = LUA**. Ne pas affecter un deuxième port à LUA. Port Power peut rester désactivé si inutilisé.
+3. Sur la radio, appuyer sur **SYS → Matériel (Hardware) → Port série (Serial Port)** et choisir **AUX2 = LUA** pour J2 sur la MK2, ou **AUX1 = LUA** si le raccordement utilise AUX1. Ne pas affecter un deuxième port à LUA. Port Power peut rester désactivé si inutilisé.
 4. Appuyer sur **MDL → Fonctions spéciales** et créer le réglage illustré :
 
 ![Réglages de la fonction spéciale Lua](../../fabrication/BURC_V2/fonction-lua.fr.svg)
@@ -203,7 +234,7 @@ Cette section est facultative. Pour les commandes tactiles uniquement, conserver
 | Répétition | ON si proposée |
 | Activer | Oui |
 
-5. Dans Écrans, activer **UART — EdgeTX Lua (AUX1)** pour le modèle.
+5. Dans Écrans, activer **UART — EdgeTX Lua (AUX1)** pour le modèle. Ce libellé désigne le mode UART/Lua du BURC : il convient également à AUX2. Le script `rcul.lua` n'impose pas de numéro de port et le firmware BURC reste identique.
 6. Affecter dans les réglages POD du BURC les **voies de sortie CH1 à CH16 de la radio** correspondant aux axes ou à la puissance souhaités. Ce ne sont pas les numéros TR. Par exemple, si CH3 contient les gaz, choisir 3 pour la source de puissance lorsqu'elle doit suivre les gaz. Ne pas assigner à un axe de joystick une voie portant un message RCUL.
 
 Le script transmet environ 20 fois par seconde les 16 valeurs finales du mixeur EdgeTX, à 115200 bauds, 8N1 non inversé. Il n'ajoute pas une nouvelle voie RF. Éviter de lancer un script autonome pendant le pilotage, car il peut suspendre les scripts de fonction.
@@ -226,10 +257,10 @@ Commencer **sans propulsion ni actionneurs raccordés**, avec le modèle EdgeTX 
 | Radio seule | Les voies normales de gaz et gouvernail répondent aux commandes habituelles. |
 | BURC allumé | Le moniteur de voies TX16S montre les voies d'écolage utilisées. Les barres des voies Xany/Sextet peuvent varier rapidement : elles transportent des symboles, pas un état tout-ou-rien. |
 | Bouton ou curseur BURC | La carte de réception décode le contact ou la proportionnelle correspondante. |
-| Avec AUX1 Lua | Le debug série BURC à 115200 bauds indique `[LUA RX] LIVE`, environ +20 trames valides/s et `[LUA CH]` fournit les valeurs des voies. |
+| Avec AUX1 ou AUX2 Lua | Le debug série BURC à 115200 bauds indique `[LUA RX] LIVE`, environ +20 trames valides/s et `[LUA CH]` fournit les valeurs des voies. |
 | Mouvement CH3 standard | Environ 173 à 1811, centre 992. Vérifier la voie réellement affectée au joystick ou à la puissance. |
-| Déconnexion AUX1 seule | Après 250 ms sans trame valide, `WAIT/LOST` apparaît et les commandes dépendant de l'entrée radio passent à leur comportement de sécurité. Les commandes tactiles continuent d'être émises. |
-| Reconnexion AUX1 | Retour automatique à `LIVE` et valeurs présentes. |
+| Déconnexion du câble UART seul | Après 250 ms sans trame valide, `WAIT/LOST` apparaît et les commandes dépendant de l'entrée radio passent à leur comportement de sécurité. Les commandes tactiles continuent d'être émises. |
+| Reconnexion UART | Retour automatique à `LIVE` et valeurs présentes. |
 
 La mise à zéro concerne la puissance des POD dépendant des voies entrantes ; elle ne remplace pas le failsafe du récepteur ou des contrôleurs de propulsion. Régler ces sécurités séparément et vérifier les réactions à la coupure de la liaison radio sans actionneurs raccordés. Réactiver les actionneurs uniquement après ces contrôles, puis désactiver le debug série si inutile.
 
@@ -241,7 +272,8 @@ La mise à zéro concerne la puissance des POD dépendant des voies entrantes ; 
 | Pas de voies TR dans le mixage | Vérifier le mode d'écolage du modèle, l'activation du BURC, le fil S.PORT vers GPIO17 et la polarité. |
 | TR6 fonctionne mais pas CH6 | Vérifier le mixage CH6 : source TR6, ratio 100 %, aucune courbe, pas de mixage concurrent. |
 | Les voies bougent mais la carte ne reçoit aucune commande RCUL | Vérifier le protocole, le format du message et la voie de réception dans Cartes, les limites/inversions des sorties EdgeTX et le nombre de voies transmises par le module RF. |
-| `[LUA RX] WAIT/LOST` | Vérifier GPIO18, AUX1 TX et masse, AUX1=LUA, fichier rcul.lua sur la SD radio, fonction spéciale ON et activée. |
+| `[LUA RX] WAIT/LOST` | Vérifier GPIO18, TX réel et masse, port AUX sélectionné = LUA, fichier rcul.lua sur la SD radio, fonction spéciale ON et activée. |
+| AUX2 absent du menu Matériel | Vérifier si EdgeTX a été compilé avec Bluetooth ; utiliser la procédure CloudBuild de la section 8 ou bien AUX1. |
 | La fonction spéciale ne propose pas rcul | Vérifier le chemin `/SCRIPTS/FUNCTIONS/rcul.lua`, l'extension et redémarrer EdgeTX. |
 | Impossible de sélectionner UART Lua | Mettre à jour BURC et Écrans vers les versions offrant ce mode. |
 | Le joystick POD ne répond pas | Vérifier que le debug affiche les voies attendues, choisir les voies CH de sortie de la radio dans le réglage POD, pas les TR. |
