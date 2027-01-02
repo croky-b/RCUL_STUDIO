@@ -50,6 +50,5 @@ Pour AUX2, seul le TX réel est indispensable si la masse commune par la baie JR
 > [!IMPORTANT]
 > Régler et mesurer la sortie du MP1584 à **5 V avant de raccorder le BURC**. Ne pas ponter D3. GPIO17 et GPIO18 sont des signaux 3,3 V : ne jamais leur appliquer 5 V ou VBAT. Vérifier également l'absence de retour d'alimentation par les lignes de données : le SS12D00 ne coupe que VBAT. Ne pas laisser les signaux actifs vers un BURC hors tension sans interface adaptée à la coupure d'alimentation (par exemple buffers avec fonction Ioff). Déconnecter les autres sources avant une programmation USB.
 
-Le calibre du SS12D00 dépend du fabricant (par exemple [0,3 A](https://www.gangyuan.com/Products/ss12d00.html) ou [0,5 A](https://datasheet.lcsc.com/lcsc/2410121613_SOFNG-SS-12D00-G3_C22355741.pdf)). Le montage direct en série ne convient que si son calibre en courant continu couvre le courant d'entrée maximal du MP1584, y compris au démarrage. Mesurer ce courant avec l'écran et les accessoires ; sinon utiliser un interrupteur adapté ou une commande de puissance. Le module MP1584 doit aussi être dimensionné pour la charge réelle.
 
 Voir le [guide complet BURC sur TX16S](../../../documentation/BURC_TX16S/README.md) pour le raccordement J2/AUX2, EdgeTX et le script Lua.
