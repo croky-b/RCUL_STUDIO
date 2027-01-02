@@ -87,7 +87,7 @@ In **RCUL Studio Screens**, open/create the BURC model and select **Trainer and 
 
 | Setting | JR bay only | JR bay + AUX1 or AUX2 Lua |
 | --- | --- | --- |
-| GPIO17 output | SBUS OUT Futaba — non-inverted TX | SBUS OUT Futaba — non-inverted TX |
+| GPIO17 output | SBUS OUT — inverted TX | SBUS OUT — inverted TX |
 | GPIO18 input | Input disabled | UART — EdgeTX Lua (AUX1) |
 | SBUS speed | NORMAL — 14 ms | NORMAL — 14 ms |
 | REP | REP 2 — 3 frames per symbol | REP 2 — 3 frames per symbol |

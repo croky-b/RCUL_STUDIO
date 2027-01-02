@@ -68,7 +68,7 @@ In **Configuration BURC**, check the model settings:
 | Setting | Value |
 | --- | --- |
 | Transmission | Xany classique · M1 à M6 |
-| Trainer output | SBUS OUT Futaba · TX non inversé (non-inverted TX) |
+| Trainer output | SBUS OUT — TX inversé (inverted TX) |
 | SBUS speed | NORMAL · 14 ms |
 | Additional repetitions REP | 2 |
 | Automatically adapt formats to the model's controls | Enabled |

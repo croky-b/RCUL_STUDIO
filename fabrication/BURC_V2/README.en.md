@@ -135,7 +135,7 @@ Select the model and open **Trainer and transmission · This model**.
 
 | Setting | JR bay only | JR bay + AUX1 Lua |
 | --- | --- | --- |
-| GPIO17 radio output | SBUS OUT Futaba — non-inverted TX | SBUS OUT Futaba — non-inverted TX |
+| GPIO17 radio output | SBUS OUT — inverted TX | SBUS OUT — inverted TX |
 | GPIO18 radio input | Input disabled | **UART — EdgeTX Lua (AUX1)** |
 | SBUS speed | NORMAL — 14 ms | NORMAL — 14 ms |
 | REP | REP 2 — 3 frames per symbol | REP 2 — 3 frames per symbol |

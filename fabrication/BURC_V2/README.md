@@ -136,7 +136,7 @@ Sélectionner le modèle puis **Écolage et transmission · Ce modèle**.
 
 | Paramètre | Baie JR seule | Baie JR + AUX1 Lua |
 | --- | --- | --- |
-| Sortie radio GPIO17 | SBUS OUT Futaba — TX non inversé | SBUS OUT Futaba — TX non inversé |
+| Sortie radio GPIO17 | SBUS OUT — TX inversé | SBUS OUT — TX inversé |
 | Entrée radio GPIO18 | Entrée désactivée | **UART — EdgeTX Lua (AUX1)** |
 | Vitesse SBUS | NORMAL — 14 ms | NORMAL — 14 ms |
 | Répétitions REP | REP 2 — 3 trames par symbole | REP 2 — 3 trames par symbole |

@@ -87,11 +87,13 @@ Dans **RCUL Studio Écrans**, ouvrir ou créer un modèle BURC, puis **Écolage 
 
 | Paramètre | Baie JR seule | Baie JR + AUX1 ou AUX2 Lua |
 | --- | --- | --- |
-| Sortie GPIO17 | SBUS OUT Futaba — TX non inversé | SBUS OUT Futaba — TX non inversé |
+| Sortie GPIO17 | SBUS OUT — TX inversé | SBUS OUT — TX inversé |
 | Entrée GPIO18 | Entrée désactivée | UART — EdgeTX Lua (AUX1) |
 | Vitesse SBUS | NORMAL — 14 ms | NORMAL — 14 ms |
 | REP | REP 2 — 3 trames par symbole | REP 2 — 3 trames par symbole |
 | Debug série radio | Non | Oui pendant la configuration |
+
+Pour le S.PORT de la baie JR de la TX16S, choisir **SBUS OUT — TX inversé**, et non Futaba. Ce réglage est indépendant de l'entrée UART/Lua facultative.
 
 Choisir le protocole de réception correspondant à celui configuré dans les cartes : **Xany classique** ou **Sextet**. Le format, les voies et les messages doivent être cohérents entre Écrans et Cartes.
 

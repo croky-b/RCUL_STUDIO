@@ -66,7 +66,7 @@ Dans **Configuration BURC**, vérifier les paramètres du modèle :
 | Paramètre | Valeur |
 | --- | --- |
 | Transmission | Xany classique · M1 à M6 |
-| Sortie d'écolage | SBUS OUT Futaba · TX non inversé |
+| Sortie d'écolage | SBUS OUT — TX inversé |
 | Vitesse SBUS | NORMAL · 14 ms |
 | Répétitions supplémentaires REP | 2 |
 | Adapter automatiquement les formats aux commandes du modèle | Activé |
