@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="BAIE JR V2 — MONTAGE ÉLECTRIQUE">
+<defs><marker id="blueArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#2275a5"/></marker><marker id="greenArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#13806a"/></marker></defs>
+<rect width="1280" height="640" fill="#f3f6f7"/>
+<g font-family="Arial,sans-serif" fill="#1d303b">
+<text x="30" y="46" font-size="30" font-weight="700">BAIE JR V2 — MONTAGE ÉLECTRIQUE</text>
+<rect x="28" y="82" width="258" height="476" rx="14" fill="#fff" stroke="#90a5b3" stroke-width="2"/>
+<rect x="306" y="82" width="668" height="476" rx="14" fill="#fff" stroke="#90a5b3" stroke-width="2"/>
+<rect x="994" y="82" width="258" height="476" rx="14" fill="#fff" stroke="#90a5b3" stroke-width="2"/>
+<g font-size="23" font-weight="700"><text x="48" y="119">TX16S MK2</text><text x="326" y="119">MODULE JR AMOVIBLE</text><text x="1014" y="119">BURC V2</text></g>
+<g font-size="16"><text x="48" y="146">JR</text><text x="48" y="187" font-weight="700">BAT+ / VBAT</text><text x="48" y="304" font-weight="700">GND</text><text x="48" y="407" font-weight="700">S.PORT</text><text x="48" y="481" font-size="13" font-weight="700">AUX2 · pinheader mâle (2 broches)</text><text x="48" y="515">TX réel (J2)</text>
+<text x="1014" y="178" font-weight="700">+5 V</text><text x="1014" y="198">Pastille gauche D3</text><text x="1014" y="304" font-weight="700">GND</text><text x="1014" y="407" font-weight="700">GPIO17</text><text x="1014" y="515" font-weight="700">GPIO18</text></g>
+<!-- Switched positive input and output rail -->
+<g fill="none" stroke="#c94b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M270 182H376"/><path d="M384 182L439 157"/><path d="M445 157H500V182H538"/><path d="M738 182H994"/><path d="M830 182V210"/></g>
+<g fill="#c94b43"><circle cx="376" cy="182" r="5"/><circle cx="445" cy="157" r="5"/><circle cx="445" cy="207" r="5" fill="#fff" stroke="#c94b43" stroke-width="3"/><circle cx="830" cy="182" r="5"/></g>
+<g font-size="15" font-weight="700"><text x="354" y="151">COM</text><text x="452" y="151">ON</text><text x="452" y="211">OFF</text></g>
+<text x="338" y="239" font-size="16" font-weight="700">SS12D00 · 2 positions</text><text x="338" y="259" font-size="13">Borne inutilisée : OFF</text>
+<!-- Converter -->
+<rect x="538" y="146" width="200" height="116" rx="10" fill="#e1efe9" stroke="#458468" stroke-width="2"/>
+<text x="638" y="170" text-anchor="middle" font-size="20" font-weight="700">MP1584</text>
+<text x="550" y="199" font-size="15" font-weight="700">IN+</text><text x="726" y="199" text-anchor="end" font-size="15" font-weight="700">OUT+</text>
+<text x="550" y="248" font-size="15" font-weight="700">IN−</text><text x="726" y="248" text-anchor="end" font-size="15" font-weight="700">OUT−</text>
+<text x="638" y="218" text-anchor="middle" font-size="14">5 V</text>
+<!-- LED resistor series -->
+<rect x="820" y="210" width="20" height="28" fill="#fff" stroke="#c94b43" stroke-width="3"/><path d="M830 238V251" stroke="#c94b43" stroke-width="4" fill="none"/>
+<path d="M819 251H841L830 268Z" fill="#29a061" stroke="#166940" stroke-width="2"/><path d="M818 270H842M830 270V299" stroke="#344653" stroke-width="3" fill="none"/>
+<path d="M844 254l11 -10m-3 1l4 -2 -1 5m-8 12l11 -10m-3 1l4 -2 -1 5" stroke="#29a061" stroke-width="1.8" fill="none"/>
+<text x="851" y="230" font-size="15" font-weight="700">1 kΩ</text><text x="851" y="278" font-size="15">LED verte</text><text x="846" y="172" font-size="15" fill="#c94b43" font-weight="700">5 V régulé</text>
+<!-- Ground rail -->
+<g stroke="#344653" stroke-width="4" fill="none" stroke-linecap="round"><path d="M270 299H994"/><path d="M565 262V299M712 262V299"/></g>
+<g fill="#344653"><circle cx="565" cy="299" r="5"/><circle cx="712" cy="299" r="5"/><circle cx="830" cy="299" r="5"/></g><text x="638" y="324" text-anchor="middle" font-size="15" font-weight="700">Masse commune</text>
+<!-- SBUS signal from BURC to radio -->
+<path d="M994 402H270" stroke="#13806a" stroke-width="4" fill="none" marker-end="url(#greenArrow)"/><text x="638" y="384" font-size="17" font-weight="700" fill="#13806a" text-anchor="middle">SBUS · TX inversé</text>
+<!-- UART signal from radio to BURC -->
+<path d="M270 510H994" stroke="#2275a5" stroke-width="4" stroke-dasharray="11 6" fill="none" marker-end="url(#blueArrow)"/><text x="638" y="492" font-size="17" font-weight="700" fill="#2275a5" text-anchor="middle">UART / Lua · 3,3 V · facultatif</text>
+<text x="32" y="586" font-size="16" font-weight="700" fill="#b13d34">Signaux logiques : 3,3 V uniquement</text><text x="32" y="610" font-size="15">L’interrupteur n’isole pas les lignes de données. · Ordre des broches non représenté</text>
+</g></svg>
