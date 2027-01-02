@@ -50,6 +50,5 @@ For AUX2, only actual TX is required if the common ground through the JR bay is 
 > [!IMPORTANT]
 > Adjust and measure the MP1584 output to **5 V before connecting BURC**. Do not bridge D3. GPIO17 and GPIO18 are 3.3 V logic signals: never apply 5 V or VBAT. Check for back-powering through data lines: the SS12D00 switches only VBAT. Do not leave active data signals connected to an unpowered BURC without a suitable power-off-protected interface (e.g. buffers with Ioff). Disconnect other power sources before USB programming.
 
-The SS12D00 current rating depends on the manufacturer (e.g. [0.3 A](https://www.gangyuan.com/Products/ss12d00.html) or [0.5 A](https://datasheet.lcsc.com/lcsc/2410121613_SOFNG-SS-12D00-G3_C22355741.pdf)). Direct series wiring is suitable only if the DC rating covers the MP1584 maximum input current, including startup. Measure it with the display and accessories; otherwise use an appropriately rated switch or power switch circuit. The MP1584 module must also be suitable for the actual load.
 
 See the [complete BURC TX16S guide](../../../documentation/BURC_TX16S/README.en.md) for J2/AUX2, EdgeTX and Lua setup.
