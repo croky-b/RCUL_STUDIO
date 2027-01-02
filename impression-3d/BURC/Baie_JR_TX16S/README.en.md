@@ -10,6 +10,10 @@
 
 Insert a female pin header into each of the two recesses in the JR bay body: the rectangular opening in the separate insert and the rectangular recess formed in the enclosure itself. The headers are designed for a tight fit. Light sanding is required to adjust the fit. Retain a tight fit to keep the headers securely in place.
 
+### BURC output connector
+
+The **four-pin female XH-type connector** fits into its dedicated mounting piece. It allows the cable between the JR bay module and the BURC display to be disconnected without dismantling the module.
+
 ![Parts list](Baie_JR_V2_Planche_Nomenclature.png)
 
 ![Pin header assembly](Baie_JR_V2_Planche_Pinheader.png)
@@ -29,6 +33,18 @@ The JR module takes power and the trainer signal from the original JR bay connec
 | Green LED + 1 kΩ resistor (¼ W) | 5 V power indicator |
 | JR bay female header | VBAT, GND and S.PORT |
 | Two-pin male header + female header | AUX2 signal connection |
+| Four-pin female XH-type connector | Detachable connection to the BURC display |
+
+### XH connector — four signals
+
+| Signal | BURC connection |
+| --- | --- |
+| Regulated +5 V | D3 left pad |
+| GND | Common ground |
+| SBUS | GPIO17 (BURC output) |
+| AUX2 — UART/Lua | GPIO18 (BURC input) |
+
+The table lists the four signals, not their physical contact order. Identify the corresponding pinout at both ends of the cable before connecting it.
 
 ### Connections
 

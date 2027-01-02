@@ -10,6 +10,10 @@
 
 Insérer une barrette de connecteurs femelles (pin header femelle) dans chacun des deux logements du corps de baie JR : le logement rectangulaire de la pièce rapportée et le logement rectangulaire intégré au corps. Les barrettes sont prévues pour un montage serré. Un léger ponçage d’ajustement est nécessaire pour permettre l’insertion. Conserver un montage serré afin d’assurer leur maintien.
 
+### Connecteur de sortie vers le BURC
+
+Le connecteur **XH femelle à 4 broches** s'insère dans la pièce de support prévue à cet effet. Il permet de débrancher le câble qui relie le module de baie JR à l'écran BURC, sans démonter le module.
+
 ![Nomenclature](Baie_JR_V2_Planche_Nomenclature.png)
 
 ![Montage du pinheader](Baie_JR_V2_Planche_Pinheader.png)
@@ -29,6 +33,18 @@ Le module JR récupère l'alimentation et le signal d'écolage sur le connecteur
 | LED verte + résistance 1 kΩ (¼ W) | Voyant de présence du 5 V |
 | Connecteur femelle de baie JR | VBAT, GND et S.PORT |
 | Pinheader mâle 2 broches + connecteur femelle | Passage du signal AUX2 |
+| Connecteur type XH femelle 4 broches | Liaison démontable vers l'écran BURC |
+
+### Connecteur XH — quatre signaux
+
+| Signal | Raccordement côté BURC |
+| --- | --- |
+| +5 V régulé | Pastille gauche D3 |
+| GND | Masse commune |
+| SBUS | GPIO17 (sortie BURC) |
+| AUX2 — UART/Lua | GPIO18 (entrée BURC) |
+
+Le tableau indique les quatre signaux, pas l’ordre physique des contacts. Repérer le brochage correspondant aux deux extrémités du câble avant connexion.
 
 ### Raccordements
 
