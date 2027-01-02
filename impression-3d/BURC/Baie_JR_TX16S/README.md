@@ -43,7 +43,6 @@ Le module JR récupère l'alimentation et le signal d'écolage sur le connecteur
 | GPIO17 du BURC | JR S.PORT — écolage SBUS (TX inversé) |
 | TX réel d'AUX2 (J2), via le pinheader | GPIO18 du BURC — UART/Lua, facultatif |
 
-Le SS12D00 coupe bien **l'alimentation du MP1584**, et non sa sortie. La LED est branchée sur le 5 V régulé, en parallèle de l'écran, avec sa résistance en série. Vérifier COM et la borne ON au multimètre en mode continuité avant de souder.
 
 Pour AUX2, seul le TX réel est indispensable si la masse commune par la baie JR est assurée. Le second contact peut servir à la masse s'il est câblé ainsi. Aucun ordre gauche/droite n'est imposé par ce schéma : repérer les deux contacts du pinheader au multimètre. Ne pas raccorder l'alimentation ni le RX réel du port AUX au BURC.
 
