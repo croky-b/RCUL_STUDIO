@@ -227,3 +227,4 @@ See the [mechanical assembly of the POD360 option](../../impression-3d/BURC/Boit
 ## 3D printing
 
 - [Enclosure and TX16S mount for BURC](../../impression-3d/BURC/README.en.md)
+- [JR bay module V2 for TX16S](../../impression-3d/BURC/Baie_JR_TX16S/README.en.md)

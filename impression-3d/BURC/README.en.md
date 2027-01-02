@@ -10,5 +10,6 @@ STL files for the mechanical parts of the BURC and its accessories.
 | [TX16S mount](Support_TX16S/README.en.md) | Mount and arm — 2 STL files |
 | [POD360](POD360/README.en.md) | Rotary and proportional control — 8 STL files |
 | [TX16S POD360 extension](Extension%20pod360%20TX16S/README.en.md) | Removable POD360 mount on the TX16S, using the transmitter's existing holes — 5 STL files |
+| [TX16S JR bay module](Baie_JR_TX16S/README.en.md) | Assembly views and illustrated parts list |
 
-Each folder contains the STL files, an exploded view, an illustrated parts list and assembly information.
+The folders contain the available STL files, exploded views, illustrated parts lists and assembly information.

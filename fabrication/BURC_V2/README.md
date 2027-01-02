@@ -228,3 +228,4 @@ Voir le [montage mécanique de l'option POD360](../../impression-3d/BURC/Boitier
 ## Impression 3D
 
 - [Boîtier et support TX16S pour BURC](../../impression-3d/BURC/)
+- [Module baie JR V2 pour TX16S](../../impression-3d/BURC/Baie_JR_TX16S/)
