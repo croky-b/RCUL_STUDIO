@@ -43,8 +43,6 @@ The JR module takes power and the trainer signal from the original JR bay connec
 | BURC GPIO17 | JR S.PORT — SBUS trainer (inverted TX) |
 | AUX2 actual TX (J2), through the header | BURC GPIO18 — optional UART/Lua |
 
-The SS12D00 switches off **the MP1584 input supply**, not its output. The LED is connected across the regulated 5 V supply in parallel with the display, with its series resistor. Identify COM and ON using a continuity meter before soldering.
-
 For AUX2, only actual TX is required if the common ground through the JR bay is established. The second contact can carry ground if wired accordingly. This diagram does not assign a physical left/right pin order: identify the two header contacts using a multimeter. Do not connect AUX power or actual RX to BURC.
 
 > [!IMPORTANT]
